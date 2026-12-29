@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NextMove — Игроки рядом</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Public+Sans:wght@400;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-top">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">N</span>
+      <span class="brand-name">NextMove</span>
+      <span class="brand-badge">PRO</span>
+    </a>
+    <div class="header-meta"><span>ЦЕНТР И ПАРК</span><span>·</span><b>3 КМ</b></div>
+    <div class="header-actions">
+      <a class="btn btn-primary" href="create.html">Создать игру</a>
+    </div>
+  </div>
+  <nav class="main-nav" aria-label="Основная навигация">
+    <div class="container nav-inner"><a class="nav-link active" href="index.html">Игроки</a><a class="nav-link" href="venues.html">Площадки</a><a class="nav-link" href="tournaments.html">Турниры</a><a class="nav-link" href="create.html">Создать игру</a><a class="nav-link" href="beginners.html">Новичкам</a><a class="nav-link" href="facts.html">Факты о спорте</a><a class="nav-link" href="profile.html">Профиль</a><a class="nav-link" href="about.html">О создателе</a></div>
+  </nav>
+</header>
+<main class="container">
+<section class="players-page">
+<input class="filter-input" type="radio" name="sport" id="sport-all" checked>
+    <input class="filter-input" type="radio" name="sport" id="sport-volleyball">
+    <input class="filter-input" type="radio" name="sport" id="sport-football">
+    <input class="filter-input" type="radio" name="sport" id="sport-basketball">
+    <input class="filter-input" type="radio" name="sport" id="sport-tennis">
+    <input class="filter-input" type="radio" name="freenow" id="free-all" checked>
+    <input class="filter-input" type="radio" name="freenow" id="free-now">
+
+    <div class="page-head">
+      <div>
+        <h1 class="page-title">Игроки готовы к матчу</h1>
+        <p class="page-sub">Локальные игроки рядом с вами. Выберите вид спорта и позовите в игру.</p>
+      </div>
+      <span class="page-note">6 ИГРОКОВ НА ПЛОЩАДКАХ</span>
+    </div>
+
+    <div class="filter-bar">
+      <div class="filter-group" role="group" aria-label="Фильтр по виду спорта">
+        <label class="filter-chip" data-filter="all" for="sport-all">Все виды</label>
+        <label class="filter-chip" data-filter="volleyball" for="sport-volleyball">Волейбол</label>
+        <label class="filter-chip" data-filter="football" for="sport-football">Футбол</label>
+        <label class="filter-chip" data-filter="basketball" for="sport-basketball">Баскетбол</label>
+        <label class="filter-chip" data-filter="tennis" for="sport-tennis">Теннис</label>
+      </div>
+      <div class="filter-group" role="group" aria-label="Доступность">
+        <label class="filter-chip" data-free="all" for="free-all">Все</label>
+        <label class="filter-chip" data-free="now" for="free-now">Свободен сейчас</label>
+      </div>
+    </div>
+
+    <div class="grid grid-players player-grid">
+      <article class="player-card theme-volleyball sport-volleyball free-now">
+        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Волейбол · Haikyu!!</span><span class="window-chip">Сегодня 19:00</span></div></div>
+        <div class="card-body">
+          <div class="player-head"><span class="avatar">МЛ</span><div><h2 class="player-name">Мая Лин</h2><p class="player-meta">Парковый район · 0.4 км</p></div></div>
+          <p class="bio">Ищу связующего или доигровщика на пару динамичных партий 4×4.</p>
+          <div class="tag-row"><span class="tag">Связующий</span><span class="tag">Средний+</span></div>
+          <div class="card-foot"><span class="venue-line"><span>Зал «Карасуно» №2</span></span><label class="btn btn-sport invite-btn" for="inviteModal">Позвать</label></div>
+        </div>
+      </article>
+
+      <article class="player-card theme-football sport-football free-now">
+        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Футбол · Blue Lock</span><span class="window-chip">Сегодня 20:00</span></div></div>
+        <div class="card-body">
+          <div class="player-head"><span class="avatar">ТВ</span><div><h2 class="player-name">Томас Вега</h2><p class="player-meta">Арена-Сити · 0.7 км</p></div></div>
+          <p class="bio">Нужен быстрый форвард на вечерний матч 5×5 в одно касание.</p>
+          <div class="tag-row"><span class="tag">5×5 · Форвард</span><span class="tag">Высокий темп</span></div>
+          <div class="card-foot"><span class="venue-line"><span>Арена «Синий Лок» 5×5</span></span><label class="btn btn-sport invite-btn" for="inviteModal">Позвать</label></div>
+        </div>
+      </article>
+
+      <article class="player-card theme-basketball sport-basketball free-now">
+        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Баскетбол · Куроко</span><span class="window-chip">Сегодня 18:30</span></div></div>
+        <div class="card-body">
+          <div class="player-head"><span class="avatar">МК</span><div><h2 class="player-name">Маркус Коул</h2><p class="player-meta">Южный корт · 0.9 км</p></div></div>
+          <p class="bio">Стритбол 3×3 до 21 очка. Ищем разыгрывающего с хорошим пасом.</p>
+          <div class="tag-row"><span class="tag">3×3 · ПГ</span><span class="tag">Рост 184 см</span></div>
+          <div class="card-foot"><span class="venue-line"><span>Корт «Сейрин» 3×3</span></span><label class="btn btn-sport invite-btn" for="inviteModal">Позвать</label></div>
+        </div>
+      </article>
+
+      <article class="player-card theme-volleyball sport-volleyball not-free">
+        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Волейбол · Haikyu!!</span><span class="window-chip">Завтра 14:00</span></div></div>
+        <div class="card-body">
+          <div class="player-head"><span class="avatar">ПН</span><div><h2 class="player-name">Прия Наир</h2><p class="player-meta">Центр-Парк · 1.1 км</p></div></div>
+          <p class="bio">Отработка приёма и лёгкий микст 6×6 завтра днём.</p>
+          <div class="tag-row"><span class="tag">Либеро</span><span class="tag">Любитель</span></div>
+          <div class="card-foot"><span class="venue-line"><span>Зал «Карасуно» №2</span></span><label class="btn btn-sport invite-btn" for="inviteModal">Позвать</label></div>
+        </div>
+      </article>
+
+      <article class="player-card theme-football sport-football not-free">
+        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Футбол · Blue Lock</span><span class="window-chip">Сб 10:00</span></div></div>
+        <div class="card-body">
+          <div class="player-head"><span class="avatar">КС</span><div><h2 class="player-name">Кенджи Сато</h2><p class="player-meta">Северный квартал · 1.4 км</p></div></div>
+          <p class="bio">Субботний мини-турнир 1×1 и 5×5 на выбывание. Ищем ещё двоих.</p>
+          <div class="tag-row"><span class="tag">5×5 · Хавбек</span><span class="tag">Продвинутый</span></div>
+          <div class="card-foot"><span class="venue-line"><span>Арена «Синий Лок» 5×5</span></span><label class="btn btn-sport invite-btn" for="inviteModal">Позвать</label></div>
+        </div>
+      </article>
+
+      <article class="player-card theme-tennis sport-tennis not-free">
+        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Теннис · Court Club</span><span class="window-chip">Вс 11:00</span></div></div>
+        <div class="card-body">
+          <div class="player-head"><span class="avatar">ЕР</span><div><h2 class="player-name">Елена Ростова</h2><p class="player-meta">Олимпийский б-р · 1.7 км</p></div></div>
+          <p class="bio">Ищу спарринг-партнёра на пару сетов в одиночном разряде.</p>
+          <div class="tag-row"><span class="tag">1×1 · NTRP 3.5</span><span class="tag">Хард</span></div>
+          <div class="card-foot"><span class="venue-line"><span>Теннис-клуб «Олимп»</span></span><label class="btn btn-sport invite-btn" for="inviteModal">Позвать</label></div>
+        </div>
+      </article>
+    </div>
+
+    <div class="players-empty">
+      <strong>Матчи не найдены</strong>
+      <span>Сбросьте фильтр «Свободен сейчас» или выберите все виды спорта.</span>
+      <label class="btn btn-primary" for="sport-all">Сбросить фильтры</label>
+    </div>
+
+    <section class="map-shell" aria-label="Карта площадок">
+      <div class="map-head"><h2 class="map-title">Спортивные площадки</h2><span class="page-note">4 АКТИВНЫЕ ТОЧКИ</span></div>
+      <div class="map-grid">
+        <div class="map-canvas">
+          <svg viewBox="0 0 480 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Карта спортивных площадок района">
+            <rect width="480" height="320" fill="#ECEEEC"></rect>
+            <rect x="34" y="138" width="96" height="82" rx="6" fill="#DBE5DA" stroke="#BFC9BE"></rect>
+            <text x="82" y="182" text-anchor="middle" fill="#404941" font-family="Public Sans, sans-serif" font-size="11" font-weight="600">Центр-Парк</text>
+            <path d="M0 78 H480 M0 156 H480 M0 244 H480" stroke="#F8FAF8" stroke-width="5"></path>
+            <path d="M150 0 V320 M276 0 V320 M392 0 V320" stroke="#F8FAF8" stroke-width="5"></path>
+            <path d="M0 78 H480 M0 156 H480 M0 244 H480 M150 0 V320 M276 0 V320 M392 0 V320" stroke="#BFC9BE" stroke-width="1"></path>
+            <text x="214" y="72" fill="#707A70" font-family="JetBrains Mono, monospace" font-size="10">ул. Спортивная</text>
+            <text x="284" y="210" fill="#707A70" font-family="JetBrains Mono, monospace" font-size="10" transform="rotate(-90 284 210)">пр. Арены</text>
+          </svg>
+          <span class="venue-pin theme-volleyball pin-karasuno">Зал «Карасуно» (2)</span>
+          <span class="venue-pin theme-football pin-bluelock">Синий Лок 5×5 (2)</span>
+          <span class="venue-pin theme-basketball pin-seirin">Сейрин 3×3 (1)</span>
+          <span class="venue-pin theme-tennis pin-olymp">Теннис «Олимп» (1)</span>
+        </div>
+        <div class="map-preview">
+          <div>
+            <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;margin-bottom:8px"><h3 class="preview-title">Зал «Карасуно» №2</h3><span class="preview-badge">0.4 км</span></div>
+            <p class="preview-note">Крытый паркет, профессиональная сетка 2.43 м и свободные мячи Mikasa на стойке.</p>
+          </div>
+          <div class="preview-foot">
+            <div><strong>Мая Лин</strong><div class="player-meta">Сегодня 19:00</div></div>
+            <label class="btn btn-sport invite-btn" for="inviteModal">Позвать в игру</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <input class="modal-state" type="checkbox" id="inviteModal">
+    <div class="invite-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="invite-card">
+        <div class="modal-head">
+          <div><h2 class="modal-title" id="modalTitle">Позвать игрока</h2><p class="modal-sub">Площадка и время подставятся по выбранной карточке</p></div>
+          <label class="icon-btn" for="inviteModal" aria-label="Закрыть окно">✕</label>
+        </div>
+        <div class="field"><label for="gameSelect">Вид спорта и формат</label><select id="gameSelect" class="input"><option>Волейбол 4×4 (зал)</option><option>Футбол 5×5 (мини-поле)</option><option>Баскетбол 3×3 (стритбол)</option><option>Теннис 1×1 (хард)</option></select></div>
+        <div class="field"><label for="noteInput">Короткое сообщение</label><textarea id="noteInput" class="input" rows="3" placeholder="Привет! Буду на площадке к 19:15, возьму мяч."></textarea></div>
+        <div class="modal-actions"><label class="btn btn-ghost" for="inviteModal">Отмена</label><label class="btn btn-primary" for="inviteModal">Отправить вызов</label></div>
+      </div>
+    </div>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NextMove — Спортивные площадки</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Public+Sans:wght@400;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-top">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">N</span>
+      <span class="brand-name">NextMove</span>
+      <span class="brand-badge">PRO</span>
+    </a>
+    <div class="header-meta"><span>ЦЕНТР И ПАРК</span><span>·</span><b>3 КМ</b></div>
+    <div class="header-actions">
+      <a class="btn btn-primary" href="create.html">Создать игру</a>
+    </div>
+  </div>
+  <nav class="main-nav" aria-label="Основная навигация">
+    <div class="container nav-inner"><a class="nav-link" href="index.html">Игроки</a><a class="nav-link active" href="venues.html">Площадки</a><a class="nav-link" href="tournaments.html">Турниры</a><a class="nav-link" href="create.html">Создать игру</a><a class="nav-link" href="beginners.html">Новичкам</a><a class="nav-link" href="facts.html">Факты о спорте</a><a class="nav-link" href="profile.html">Профиль</a><a class="nav-link" href="about.html">О создателе</a></div>
+  </nav>
+</header>
+<main class="container">
+<section class="venues-page">
+<input class="filter-input" type="radio" name="v-sport" id="v-sport-all" checked>
+    <input class="filter-input" type="radio" name="v-sport" id="v-sport-volleyball">
+    <input class="filter-input" type="radio" name="v-sport" id="v-sport-football">
+    <input class="filter-input" type="radio" name="v-sport" id="v-sport-basketball">
+    <input class="filter-input" type="radio" name="v-sport" id="v-sport-tennis">
+
+    <div class="page-head">
+      <div><h1 class="page-title">Спортивные площадки</h1><p class="page-sub">Проверенные залы, поля и открытые корты района с актуальной загрузкой.</p></div>
+      <span class="page-note">6 ПЛОЩАДОК</span>
+    </div>
+
+    <div class="filter-bar">
+      <div class="filter-group" role="group" aria-label="Фильтр площадок">
+        <label class="filter-chip" data-vfilter="all" for="v-sport-all">Все</label>
+        <label class="filter-chip" data-vfilter="volleyball" for="v-sport-volleyball">Волейбол</label>
+        <label class="filter-chip" data-vfilter="football" for="v-sport-football">Футбол</label>
+        <label class="filter-chip" data-vfilter="basketball" for="v-sport-basketball">Баскетбол</label>
+        <label class="filter-chip" data-vfilter="tennis" for="v-sport-tennis">Теннис</label>
+      </div>
+    </div>
+
+    <div class="grid grid-venues venues-grid">
+      <article class="venue-card theme-volleyball sport-volleyball" id="v-karasuno">
+        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Волейбол</span><span class="window-chip">0.4 км</span></div></div>
+        <div class="card-body">
+          <h2 class="player-name">Зал «Карасуно» №2</h2>
+          <p class="bio">Крытый паркет · LED-зал до 23:00</p>
+          <p class="bio">Мячи Mikasa, сетка 2.43 м</p>
+          <div class="book-row"><span class="slots">2 свободных окна сегодня</span><label class="book-btn"><input class="book-input" type="checkbox"><span class="book-now">Забронировать</span><span class="booked">Занято вами</span></label></div>
+        </div>
+      </article>
+      <article class="venue-card theme-football sport-football" id="v-bluelock">
+        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Футбол</span><span class="window-chip">0.7 км</span></div></div>
+        <div class="card-body">
+          <h2 class="player-name">Арена «Синий Лок» 5×5</h2>
+          <p class="bio">Искусственный газон Pro · Прожекторы 24/7</p>
+          <p class="bio">Манишки, мячи и душевые</p>
+          <div class="book-row"><span class="slots">1 вечерний слот 20:00</span><label class="book-btn"><input class="book-input" type="checkbox"><span class="book-now">Забронировать</span><span class="booked">Занято вами</span></label></div>
+        </div>
+      </article>
+      <article class="venue-card theme-basketball sport-basketball" id="v-seirin">
+        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Баскетбол</span><span class="window-chip">0.9 км</span></div></div>
+        <div class="card-body">
+          <h2 class="player-name">Корт «Сейрин» 3×3</h2>
+          <p class="bio">Прорезиненный стрит-корт · Освещение до 23:00</p>
+          <p class="bio">3 кольца, табло счёта</p>
+          <div class="book-row"><span class="slots">Открыт вход без записи</span><label class="book-btn"><input class="book-input" type="checkbox"><span class="book-now">Забронировать</span><span class="booked">Занято вами</span></label></div>
+        </div>
+      </article>
+      <article class="venue-card theme-tennis sport-tennis" id="v-olymp">
+        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Теннис</span><span class="window-chip">1.7 км</span></div></div>
+        <div class="card-body">
+          <h2 class="player-name">Теннис-клуб «Олимп»</h2>
+          <p class="bio">Открытый хард US Open · Мачты до 22:00</p>
+          <p class="bio">Аренда ракеток и корзины мячей</p>
+          <div class="book-row"><span class="slots">3 корта свободно утром</span><label class="book-btn"><input class="book-input" type="checkbox"><span class="book-now">Забронировать</span><span class="booked">Занято вами</span></label></div>
+        </div>
+      </article>
+      <article class="venue-card theme-volleyball sport-volleyball">
+        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Волейбол</span><span class="window-chip">2.1 км</span></div></div>
+        <div class="card-body">
+          <h2 class="player-name">СК «Некома» (Зал Б)</h2>
+          <p class="bio">Спортивный линолеум Taraflex · Дневной свет + LED</p>
+          <p class="bio">Раздевалки, трибуна на 40 мест</p>
+          <div class="book-row"><span class="slots">Свободно в субботу 12:00</span><label class="book-btn"><input class="book-input" type="checkbox"><span class="book-now">Забронировать</span><span class="booked">Занято вами</span></label></div>
+        </div>
+      </article>
+      <article class="venue-card theme-football sport-football">
+        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Футбол</span><span class="window-chip">2.5 км</span></div></div>
+        <div class="card-body">
+          <h2 class="player-name">Манеж «Страйкер» 6×6</h2>
+          <p class="bio">Крытый манеж без ветра · LED 500 люкс</p>
+          <p class="bio">Электронное табло, вода</p>
+          <div class="book-row"><span class="slots">2 окна завтра вечером</span><label class="book-btn"><input class="book-input" type="checkbox"><span class="book-now">Забронировать</span><span class="booked">Занято вами</span></label></div>
+        </div>
+      </article>
+    </div>
+</section>
+</main>
+</body>
+</html>
