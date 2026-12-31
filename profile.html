@@ -1,7 +1,181 @@
-<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>NextMove — Профиль игрока</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Public+Sans:wght@400;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
-<input class="theme-toggle-input" type="checkbox" id="themeToggle" aria-label="Переключить цветовую тему"><header class="site-header"><div class="container header-top"><a class="brand" href="index.html"><span class="brand-mark">N</span><span class="brand-name">NextMove</span><span class="brand-badge">PRO</span></a><div class="header-meta"><span>ЛИЧНЫЙ КАБИНЕТ</span></div><div class="header-actions">
-      <label class="theme-toggle" for="themeToggle" title="Переключить светлую или тёмную тему">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3.5"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path></svg>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"></path></svg>
-        <span class="theme-toggle-thumb" aria-hidden="true"></span>
-      </label><a class="btn btn-primary" href="create.html">Создать игру</a></div></div><nav class="main-nav" aria-label="Основная навигация"><div class="container nav-inner"><a class="nav-link" href="index.html">Игроки</a><a class="nav-link" href="venues.html">Площадки</a><a class="nav-link" href="tournaments.html">Турниры</a><a class="nav-link" href="create.html">Создать игру</a><a class="nav-link" href="beginners.html">Новичкам</a><a class="nav-link" href="facts.html">Факты о спорте</a><a class="nav-link active" href="profile.html">Профиль</a><a class="nav-link" href="about.html">О создателе</a></div></nav></header><main class="container"><section><section class="profile-hero card"><div class="profile-id"><img class="profile-avatar" src="assets/avatars/alex/portrait.jpg" alt="Фото Алекса Волкова" width="76" height="76"><div><h1 class="profile-name">Алекс Волков</h1><p class="profile-sub">Центр-Парк · Волейбол (Связующий), Футбол 5×5 (Форвард)</p></div></div><label class="status-btn" for="statusToggleInput"><input type="checkbox" id="statusToggleInput" checked><span class="status-free">Статус: Свободен сегодня</span><span class="status-busy">Статус: Занят до выходных</span></label></section><div class="grid grid-stats section-gap"><div class="card" style="padding:18px;display:flex;flex-direction:column;gap:4px"><span class="player-meta">СЫГРАНО МАТЧЕЙ</span><strong style="font-family:var(--font-display);font-size:40px;line-height:1">28</strong><span style="color:var(--primary-container);font-weight:600;font-size:13px">+4 за последний месяц</span></div><div class="card" style="padding:18px;display:flex;flex-direction:column;gap:4px"><span class="player-meta">РЕЙТИНГ НАДЁЖНОСТИ</span><strong style="font-family:var(--font-display);font-size:40px;line-height:1">98%</strong><span style="color:var(--muted);font-size:13px">Без опозданий и отмен</span></div><div class="card" style="padding:18px;display:flex;flex-direction:column;gap:4px"><span class="player-meta">ЛЮБИМЫЙ ЗАЛ</span><strong style="font-family:var(--font-display);font-size:24px;text-transform:uppercase">Зал «Карасуно» №2</strong><span style="color:var(--muted);font-size:13px">14 игр на паркете</span></div></div><section class="card section-gap" style="padding:20px;display:flex;flex-direction:column;gap:12px"><h2 class="guide-title">Недавние матчи</h2><div class="match-row"><div><p class="match-title">Волейбол 4×4 · Зал «Карасуно» №2</p><p class="match-sub">Партнёры: Мая Лин, Прия Наир</p></div><span class="result-tag result-volley">Победа 2:1</span></div><div class="match-row"><div><p class="match-title">Футбол 5×5 · Арена «Синий Лок»</p><p class="match-sub">Партнёры: Томас Вега, Кенджи Сато</p></div><span class="result-tag result-football">Счёт 6:5</span></div></section></section></main></body></html>
+<!DOCTYPE html>
+<html lang="ru" data-theme="lime-dark" data-season="offseason" data-lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NextMove — Профиль игрока</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Public+Sans:wght@400;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/css/style.css">
+</head>
+<body data-page="profile"><span class="theme-anchor" id="theme-lime-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-violet-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-ocean-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-mint-light" aria-hidden="true"></span><span class="theme-anchor" id="theme-sunset-light" aria-hidden="true"></span><span class="theme-anchor" id="theme-rose-light" aria-hidden="true"></span>
+<input type="checkbox" id="navToggle" class="page-input" aria-hidden="true" tabindex="-1">
+
+<header class="site-header">
+  <div class="container header-top">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">N</span>
+      <span class="brand-name">NextMove</span>
+      <span class="brand-badge">PRO</span>
+    </a>
+    
+    <div class="header-actions">
+      
+      <div class="lang-control">
+        <a class="lang-btn active" href="profile.html">RU</a>
+        <a class="lang-btn" href="en/profile.html">EN</a>
+      </div>
+      <details class="palette-control">
+        <summary class="palette-btn" title="Цветовые темы" aria-label="Цветовые темы">
+          <span class="palette-dot" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)" aria-hidden="true"></span>
+        </summary>
+        <div class="palette-pop">
+          
+          <a class="theme-opt" href="#theme-lime-dark" title="lime-dark" aria-label="lime-dark" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-violet-dark" title="violet-dark" aria-label="violet-dark" style="background:linear-gradient(135deg,#0e0b14 50%,#a78bfa 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-ocean-dark" title="ocean-dark" aria-label="ocean-dark" style="background:linear-gradient(135deg,#08131a 50%,#4dd0e1 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-mint-light" title="mint-light" aria-label="mint-light" style="background:linear-gradient(135deg,#f2f4ee 50%,#173f2b 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-sunset-light" title="sunset-light" aria-label="sunset-light" style="background:linear-gradient(135deg,#faf3ec 50%,#c2410c 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-rose-light" title="rose-light" aria-label="rose-light" style="background:linear-gradient(135deg,#fbf2f4 50%,#be185d 50%)"></a>
+          
+        </div>
+      </details>
+      
+      <label class="burger" for="navToggle" aria-label="Меню"><span></span><span></span><span></span></label>
+    </div>
+  </div>
+  <nav class="main-nav" aria-label="Основная навигация">
+    <div class="container nav-inner">
+      
+      <a class="nav-link" href="index.html">Игроки</a>
+      
+      <a class="nav-link" href="venues.html">Площадки</a>
+      
+      <a class="nav-link" href="tournaments.html">Турниры</a>
+      
+      
+      
+      <a class="nav-link" href="beginners.html">Новичкам</a>
+      
+      <a class="nav-link" href="facts.html">Факты о спорте</a>
+      
+      
+      
+      <a class="nav-link active" href="profile.html">Профиль</a>
+      
+      <a class="nav-link" href="about.html">О создателе</a>
+      
+    </div>
+  </nav>
+</header>
+
+
+
+
+
+<main class="container">
+
+<section>
+  <section class="profile-hero card reveal">
+    <div class="profile-id">
+      <img class="profile-avatar" src="static/assets/avatars/alex/portrait.jpg" alt="Алекс Волков" width="76" height="76">
+      <div><h1 class="profile-name">Алекс Волков</h1><p class="profile-sub">Центр-Парк · Волейбол (Связующий), Футбол 5×5 (Форвард)</p></div>
+    </div>
+    
+  </section>
+
+  <div class="grid grid-stats three section-gap reveal">
+    <div class="card" style="padding:18px;display:flex;flex-direction:column;gap:4px"><span class="player-meta">СЫГРАНО МАТЧЕЙ</span><strong style="font-family:var(--font-display);font-size:40px;line-height:1">28</strong><span style="color:var(--primary-container);font-weight:600;font-size:13px">+4 за последний месяц</span></div>
+    <div class="card" style="padding:18px;display:flex;flex-direction:column;gap:4px"><span class="player-meta">РЕЙТИНГ НАДЁЖНОСТИ</span><strong style="font-family:var(--font-display);font-size:40px;line-height:1">98%</strong><span style="color:var(--muted);font-size:13px">Без опозданий и отмен</span></div>
+    <div class="card" style="padding:18px;display:flex;flex-direction:column;gap:4px"><span class="player-meta">ЛЮБИМЫЙ ЗАЛ</span><strong style="font-family:var(--font-display);font-size:24px;text-transform:uppercase">Зал «Карасуно» №2</strong><span style="color:var(--muted);font-size:13px">14 игр на паркете</span></div>
+  </div>
+
+  <section class="card section-gap reveal" style="padding:20px;display:flex;flex-direction:column;gap:12px">
+    <h2 class="guide-title">Ближайшие матчи</h2>
+    <div class="match-row"><div><p class="match-title">Волейбол 4×4 · Зал «Карасуно» №2</p><p class="match-sub">Партнёры: Мая Лин, Прия Наир</p></div><span class="result-tag result-volley">Победа 2:1</span></div>
+    <div class="match-row"><div><p class="match-title">Футбол 5×5 · Арена «Синий Лок»</p><p class="match-sub">Партнёры: Томас Вега, Кенджи Сато</p></div><span class="result-tag result-football">Счёт 6:5</span></div>
+  </section>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand"><span class="brand-mark">N</span><span class="brand-name">NextMove</span><span class="brand-badge">PRO</span></div>
+    <p class="footer-note">Статический сайт на HTML и CSS — без Python и JavaScript.</p>
+    <div class="footer-links">
+      <a href="beginners.html">Новичкам</a>
+      <a href="facts.html">Факты</a>
+      <a href="about.html">О создателе</a>
+    </div>
+    <div class="footer-copy">© 2027 NextMove · Loik Nuramhadzoda</div>
+  </div>
+</footer>
+
+
+
+<label class="backdrop" for="navToggle" aria-hidden="true"></label>
+<aside class="mobile-menu" id="mobileMenu" aria-label="Меню">
+  <div class="mm-head">
+    <a class="brand" href="index.html"><span class="brand-mark">N</span><span class="brand-name">NextMove</span><span class="brand-badge">PRO</span></a>
+    <label class="icon-btn" for="navToggle" aria-label="Закрыть">✕</label>
+  </div>
+  <nav class="mm-nav" aria-label="Мобильная навигация">
+    
+    <a class="mm-link" href="index.html">Игроки</a>
+    
+    <a class="mm-link" href="venues.html">Площадки</a>
+    
+    <a class="mm-link" href="tournaments.html">Турниры</a>
+    
+    
+    
+    <a class="mm-link" href="beginners.html">Новичкам</a>
+    
+    <a class="mm-link" href="facts.html">Факты о спорте</a>
+    
+    
+    
+    <a class="mm-link active" href="profile.html">Профиль</a>
+    
+    <a class="mm-link" href="about.html">О создателе</a>
+    
+  </nav>
+  <div class="mm-controls">
+    
+    
+    <div class="mm-row">
+      <span class="control-label">Цветовые темы</span>
+      <div class="mm-themes">
+        
+        <a class="theme-opt" href="#theme-lime-dark" title="lime-dark" aria-label="lime-dark" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-violet-dark" title="violet-dark" aria-label="violet-dark" style="background:linear-gradient(135deg,#0e0b14 50%,#a78bfa 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-ocean-dark" title="ocean-dark" aria-label="ocean-dark" style="background:linear-gradient(135deg,#08131a 50%,#4dd0e1 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-mint-light" title="mint-light" aria-label="mint-light" style="background:linear-gradient(135deg,#f2f4ee 50%,#173f2b 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-sunset-light" title="sunset-light" aria-label="sunset-light" style="background:linear-gradient(135deg,#faf3ec 50%,#c2410c 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-rose-light" title="rose-light" aria-label="rose-light" style="background:linear-gradient(135deg,#fbf2f4 50%,#be185d 50%)"></a>
+        
+      </div>
+    </div>
+    <div class="mm-row">
+      <span class="control-label">Language / Язык</span>
+      <div class="lang-control">
+        <a class="lang-btn active" href="profile.html">RU</a>
+        <a class="lang-btn" href="en/profile.html">EN</a>
+      </div>
+    </div>
+  </div>
+</aside>
+</body>
+</html>

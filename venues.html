@@ -1,16 +1,17 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="lime-dark" data-season="offseason" data-lang="ru">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NextMove — Спортивные площадки</title>
+<title>NextMove — Площадки рядом</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Public+Sans:wght@400;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="static/css/style.css">
 </head>
-<body>
-<input class="theme-toggle-input" type="checkbox" id="themeToggle" aria-label="Переключить цветовую тему">
+<body data-page="venues"><span class="theme-anchor" id="theme-lime-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-violet-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-ocean-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-mint-light" aria-hidden="true"></span><span class="theme-anchor" id="theme-sunset-light" aria-hidden="true"></span><span class="theme-anchor" id="theme-rose-light" aria-hidden="true"></span>
+<input type="checkbox" id="navToggle" class="page-input" aria-hidden="true" tabindex="-1">
+
 <header class="site-header">
   <div class="container header-top">
     <a class="brand" href="index.html">
@@ -18,100 +19,879 @@
       <span class="brand-name">NextMove</span>
       <span class="brand-badge">PRO</span>
     </a>
-    <div class="header-meta"><span>ЦЕНТР И ПАРК</span><span>·</span><b>3 КМ</b></div>
+    
     <div class="header-actions">
-      <label class="theme-toggle" for="themeToggle" title="Переключить светлую или тёмную тему">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3.5"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path></svg>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"></path></svg>
-        <span class="theme-toggle-thumb" aria-hidden="true"></span>
-      </label>
-      <a class="btn btn-primary" href="create.html">Создать игру</a>
+      
+      <div class="lang-control">
+        <a class="lang-btn active" href="venues.html">RU</a>
+        <a class="lang-btn" href="en/venues.html">EN</a>
+      </div>
+      <details class="palette-control">
+        <summary class="palette-btn" title="Цветовые темы" aria-label="Цветовые темы">
+          <span class="palette-dot" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)" aria-hidden="true"></span>
+        </summary>
+        <div class="palette-pop">
+          
+          <a class="theme-opt" href="#theme-lime-dark" title="lime-dark" aria-label="lime-dark" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-violet-dark" title="violet-dark" aria-label="violet-dark" style="background:linear-gradient(135deg,#0e0b14 50%,#a78bfa 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-ocean-dark" title="ocean-dark" aria-label="ocean-dark" style="background:linear-gradient(135deg,#08131a 50%,#4dd0e1 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-mint-light" title="mint-light" aria-label="mint-light" style="background:linear-gradient(135deg,#f2f4ee 50%,#173f2b 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-sunset-light" title="sunset-light" aria-label="sunset-light" style="background:linear-gradient(135deg,#faf3ec 50%,#c2410c 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-rose-light" title="rose-light" aria-label="rose-light" style="background:linear-gradient(135deg,#fbf2f4 50%,#be185d 50%)"></a>
+          
+        </div>
+      </details>
+      
+      <label class="burger" for="navToggle" aria-label="Меню"><span></span><span></span><span></span></label>
     </div>
   </div>
   <nav class="main-nav" aria-label="Основная навигация">
-    <div class="container nav-inner"><a class="nav-link" href="index.html">Игроки</a><a class="nav-link active" href="venues.html">Площадки</a><a class="nav-link" href="tournaments.html">Турниры</a><a class="nav-link" href="create.html">Создать игру</a><a class="nav-link" href="beginners.html">Новичкам</a><a class="nav-link" href="facts.html">Факты о спорте</a><a class="nav-link" href="profile.html">Профиль</a><a class="nav-link" href="about.html">О создателе</a></div>
+    <div class="container nav-inner">
+      
+      <a class="nav-link" href="index.html">Игроки</a>
+      
+      <a class="nav-link active" href="venues.html">Площадки</a>
+      
+      <a class="nav-link" href="tournaments.html">Турниры</a>
+      
+      
+      
+      <a class="nav-link" href="beginners.html">Новичкам</a>
+      
+      <a class="nav-link" href="facts.html">Факты о спорте</a>
+      
+      
+      
+      <a class="nav-link" href="profile.html">Профиль</a>
+      
+      <a class="nav-link" href="about.html">О создателе</a>
+      
+    </div>
   </nav>
 </header>
+
+
+
+
+
 <main class="container">
+
 <section class="venues-page">
-<input class="filter-input" type="radio" name="v-sport" id="v-sport-all" checked>
-    <input class="filter-input" type="radio" name="v-sport" id="v-sport-volleyball">
-    <input class="filter-input" type="radio" name="v-sport" id="v-sport-football">
-    <input class="filter-input" type="radio" name="v-sport" id="v-sport-basketball">
-    <input class="filter-input" type="radio" name="v-sport" id="v-sport-tennis">
-
-    <div class="page-head">
-      <div><h1 class="page-title">Спортивные площадки</h1><p class="page-sub">Проверенные залы, поля и открытые корты района с актуальной загрузкой.</p></div>
-      <span class="page-note">6 ПЛОЩАДОК</span>
+  <div class="page-head reveal">
+    <div>
+      <h1 class="page-title">Площадки рядом</h1>
+      <p class="page-sub">Залы, корты и склоны вашего района — адреса, цены и особенности площадок.</p>
     </div>
+    <span class="page-note">40 ПЛОЩАДОК ДОСТУПНО</span>
+  </div>
 
-    <div class="filter-bar">
-      <div class="filter-group" role="group" aria-label="Фильтр площадок">
-        <label class="filter-chip" data-vfilter="all" for="v-sport-all">Все</label>
-        <label class="filter-chip" data-vfilter="volleyball" for="v-sport-volleyball">Волейбол</label>
-        <label class="filter-chip" data-vfilter="football" for="v-sport-football">Футбол</label>
-        <label class="filter-chip" data-vfilter="basketball" for="v-sport-basketball">Баскетбол</label>
-        <label class="filter-chip" data-vfilter="tennis" for="v-sport-tennis">Теннис</label>
+  
+
+  
+  <div class="grid grid-venues venues-grid" id="venuesGrid">
+    <article class="venue-card theme-volleyball reveal" id="vb-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Волейбол</span><span class="window-chip">0.4 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Зал «Карасуно» №2</h2>
+    <p class="bio">Легендарный зал, где «вороньё» разгоняется до предела. Паркет, сетка 2,43 м и знаменитые мячи Mikasa — здесь начинаются большие связки.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Центр-Парк</span>
+    </div>
+    <ul class="venue-features"><li>Сетка 2,43 м</li><li>Мячи Mikasa</li><li>Паркет и трибуны</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 600 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-volleyball reveal" id="vb-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Волейбол</span><span class="window-chip">1.2 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Зал «Некома»</h2>
+    <p class="bio">Классический зал в духе «кошачьей» школы: упор на защиту и приём. Вечерние сеты для команд, которые умеют терпеть и ждать своего шанса.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Южный корт</span>
+    </div>
+    <ul class="venue-features"><li>Полиуретановое покрытие</li><li>Тренажёр для приёма</li><li>Раздевалки с душем</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 500 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-volleyball reveal" id="vb-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Волейбол</span><span class="window-chip">2.1 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Зал «Фукуродани»</h2>
+    <p class="bio">Домашний зал «сов»: высокие потолки, мощная подача и крики поддержки с трибун. Отличное освещение для вечерних игр.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Арена-Сити</span>
+    </div>
+    <ul class="venue-features"><li>Высота потолка 12 м</li><li>Профессиональные стойки</li><li>Зона разминки</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 700 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-volleyball reveal" id="vb-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Волейбол</span><span class="window-chip">3.4 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Дворец «Шираторизава»</h2>
+    <p class="bio">Зал для тех, кто делает ставку на мощь: просторное поле, жёсткие трибуны и аура абсолютной силы. Аренда для клубных тренировок.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Олимпийский б-р</span>
+    </div>
+    <ul class="venue-features"><li>Две площадки параллельно</li><li>Трибуны на 300 мест</li><li>Парковка</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 800 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-volleyball reveal" id="vb-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Волейбол</span><span class="window-chip">4.5 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Пляж «Восходящее солнце»</h2>
+    <p class="bio">Песчаный корт на набережной — волейбол под открытым небом, как летом на юге. Солнце, мяч Mikasa и команда 2×2.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Летний сезон</span>
+      <span class="tag">Набережная</span>
+    </div>
+    <ul class="venue-features"><li>Морской песок</li><li>Мячи для пляжного волейбола</li><li>Душевые у корта</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 300 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-football reveal" id="fb-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Футбол</span><span class="window-chip">0.8 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Арена «Синий Лок» 5×5</h2>
+    <p class="bio">Клетка, где рождаются эгоисты-бомбардиры: мини-поле 5×5 с бортами, сеткой и воротами-«домиками». Играй один на один со своим эго.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Летний сезон</span>
+      <span class="tag">Арена-Сити</span>
+    </div>
+    <ul class="venue-features"><li>Искусственный газон</li><li>Подсветка до 23:00</li><li>Сетка-ограждение</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 400 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-football reveal" id="fb-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Футбол</span><span class="window-chip">2.6 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Манеж «Эгоист»</h2>
+    <p class="bio">Крытый манеж с идеальным покрытием для мини-футбола в любую погоду. Турниры 5×5 каждые выходные — проверь свою формулу гола.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Северный квартал</span>
+    </div>
+    <ul class="venue-features"><li>Футзальное покрытие</li><li>Раздевалки</li><li>Трибуны для зрителей</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 1200 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-football reveal" id="fb-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Футбол</span><span class="window-chip">3.0 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Мини-поле «Исаги»</h2>
+    <p class="bio">Открытое мини-поле с мягким газоном на краю парка. Здесь удобно оттачивать дриблинг и забивать первые голы в карьере.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Летний сезон</span>
+      <span class="tag">Парковый район</span>
+    </div>
+    <ul class="venue-features"><li>Натуральный газон</li><li>Ворота 5×2 м</li><li>Скамейки запасных</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 350 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-football reveal" id="fb-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Футбол</span><span class="window-chip">1.7 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Корт «Наги»</h2>
+    <p class="bio">Компактный корт с бортами для быстрых партий 3×3 и 4×4. Тем, кто ценит касание и контроль, здесь самое место.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Летний сезон</span>
+      <span class="tag">Западный парк</span>
+    </div>
+    <ul class="venue-features"><li>Борта как в футзале</li><li>Вечерняя подсветка</li><li>Куллер с водой</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 300 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-football reveal" id="fb-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Футбол</span><span class="window-chip">0.6 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Стадиончик «Последний шанс»</h2>
+    <p class="bio">Классическое дворовое поле, где решаются последние минуты матча. Асфальт заменили резиновой крошкой — колени скажут спасибо.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Летний сезон</span>
+      <span class="tag">Южный корт</span>
+    </div>
+    <ul class="venue-features"><li>Резиновое покрытие</li><li>Ворота с сеткой</li><li>Освещение</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 250 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-basketball reveal" id="bb-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Баскетбол</span><span class="window-chip">0.5 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Корт «Сейрин» 3×3</h2>
+    <p class="bio">Тот самый уличный корт, где команда «Сейрин» впервые размялась. Стритбол 3×3, асфальт и кольца со звонкими сетками.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Летний сезон</span>
+      <span class="tag">Центр-Парк</span>
+    </div>
+    <ul class="venue-features"><li>Две стойки 3×3</li><li>Разметка FIBA 3×3</li><li>Прожекторы</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 200 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-basketball reveal" id="bb-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Баскетбол</span><span class="window-chip">2.3 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Корт «Поколение чудес»</h2>
+    <p class="bio">Открытый корт, где собираются те, кто верит в «зону». Ровный асфальт, тень деревьев и пасы, которые опережают мысль.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Летний сезон</span>
+      <span class="tag">Парковый район</span>
+    </div>
+    <ul class="venue-features"><li>Асфальт с наливным слоем</li><li>Кольца с пружиной</li><li>Зона зрителей</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 250 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-basketball reveal" id="bb-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Баскетбол</span><span class="window-chip">1.9 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Зал «Ракзан»</h2>
+    <p class="bio">Крытый зал для игры пять-на-пять с профессиональной разметкой и щитами. Здесь побеждают команды с холодной головой императора.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Арена-Сити</span>
+    </div>
+    <ul class="venue-features"><li>Паркет NBA-стандарта</li><li>Электронное табло</li><li>Трибуны на 200 мест</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 900 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-basketball reveal" id="bb-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Баскетбол</span><span class="window-chip">3.2 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Спортзал «Тоо»</h2>
+    <p class="bio">Зал академии «Тоо»: индивидуальная работа над броском, тренажёры и сетка для проходов. Тренируй бросок с любой дистанции.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Северный квартал</span>
+    </div>
+    <ul class="venue-features"><li>Бросковый тренажёр</li><li>Шесть колец</li><li>Тренажёрный зал</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 750 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-basketball reveal" id="bb-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Баскетбол</span><span class="window-chip">4.0 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Стрит-корт «Кайдзё»</h2>
+    <p class="bio">Прибрежный стритбольный корт с видом на воду. Вечером включается подсветка — игры идут до последнего мяча.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Летний сезон</span>
+      <span class="tag">Набережная</span>
+    </div>
+    <ul class="venue-features"><li>Вид на набережную</li><li>Ночная подсветка</li><li>Питьевой фонтан</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 200 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-tennis reveal" id="tn-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Теннис</span><span class="window-chip">1.3 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Теннис-клуб «Олимп»</h2>
+    <p class="bio">Главный клуб города: шесть грунтовых кортов, прокат ракеток и тренеры, которые ставят удар с нуля. Летом — вечерние турниры.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Летний сезон</span>
+      <span class="tag">Олимпийский б-р</span>
+    </div>
+    <ul class="venue-features"><li>Грунтовые корты</li><li>Прокат ракеток</li><li>Тренерский штаб</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 800 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-tennis reveal" id="tn-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Теннис</span><span class="window-chip">2.8 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Хард-корты «Форехенд»</h2>
+    <p class="bio">Четыре открытых хард-корта с профессиональной разметкой. Быстрый отскок — для любителей агрессивного тенниса.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Летний сезон</span>
+      <span class="tag">Южный корт</span>
+    </div>
+    <ul class="venue-features"><li>Хардовое покрытие</li><li>Стенка для тренировки</li><li>Освещение</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 600 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-tennis reveal" id="tn-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Теннис</span><span class="window-chip">3.6 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Крытый центр «Эйс»</h2>
+    <p class="bio">Крытый комплекс с тремя кортами и идеальным микроклиматом. Зимой здесь подают эйсы, пока на улице метёт снег.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Западный парк</span>
+    </div>
+    <ul class="venue-features"><li>Три крытых корта</li><li>Отапливаемый зал</li><li>Кафе и раздевалки</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 1400 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-tennis reveal" id="tn-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Теннис</span><span class="window-chip">2.2 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Теннис-центр «Брейк»</h2>
+    <p class="bio">Современный центр с медленным покрытием для длинных розыгрышей. Тренеры по тактике разберут твой брейк-пойнт по деталям.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Арена-Сити</span>
+    </div>
+    <ul class="venue-features"><li>Медленное покрытие</li><li>Видеоанализ</li><li>Тренеры по тактике</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 1200 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-tennis reveal" id="tn-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Теннис</span><span class="window-chip">5.2 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Парк-корт «Лоб»</h2>
+    <p class="bio">Уютный корт в парке с живой изгородью вместо ограждения. Идеален для субботних партий и первых уроков с друзьями.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Летний сезон</span>
+      <span class="tag">Парковый район</span>
+    </div>
+    <ul class="venue-features"><li>Живая изгородь</li><li>Прокат мячей</li><li>Теннисная стенка</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 450 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skating reveal" id="sk-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Катание на коньках</span><span class="window-chip">1.5 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Ледовый дворец «Кристалл»</h2>
+    <p class="bio">Крытый каток олимпийского размера с прокатом коньков и заточкой на месте. Утром — свободное катание, вечером — массовые сеансы под музыку.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Арена-Сити</span>
+    </div>
+    <ul class="venue-features"><li>Олимпийский лёд 60×30</li><li>Прокат коньков</li><li>Заточка на месте</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 400 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skating reveal" id="sk-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Катание на коньках</span><span class="window-chip">2.5 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Каток «Северное сияние»</h2>
+    <p class="bio">Крытый каток с витражным потолком: днём свет льётся как сквозь лёд, вечером включается цветная подсветка. Тёплый фуд-корт рядом.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Северный квартал</span>
+    </div>
+    <ul class="venue-features"><li>Стеклянная крыша</li><li>Цветная подсветка</li><li>Фуд-корт</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 350 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skating reveal" id="sk-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Катание на коньках</span><span class="window-chip">0.7 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Открытый каток «Зимняя сказка»</h2>
+    <p class="bio">Открытый каток на главной площади с гирляндами и горячим какао в киосках. Работает, пока мороз держит лёд.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Зимний сезон</span>
+      <span class="tag">Центр-Парк</span>
+    </div>
+    <ul class="venue-features"><li>Гирлянды</li><li>Горячие напитки</li><li>Прокат коньков</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 250 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skating reveal" id="sk-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Катание на коньках</span><span class="window-chip">1.9 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Крытый каток «Ледяная волна»</h2>
+    <p class="bio">Крытый каток с ночными сеансами под неоном и утренней хоккейной разметкой. Школа фигурного катания для детей и взрослых.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Арена-Сити</span>
+    </div>
+    <ul class="venue-features"><li>Ночные сеансы</li><li>Школа фигурного катания</li><li>Прокат и заточка</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 380 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skating reveal" id="sk-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Катание на коньках</span><span class="window-chip">3.2 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Каток «Полюс»</h2>
+    <p class="bio">Семейный крытый каток с кафе прямо у бортика. По выходным — детские сеансы с аниматорами и медленной зоной для новичков.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Олимпийский б-р</span>
+    </div>
+    <ul class="venue-features"><li>Семейные сеансы</li><li>Кафе у бортика</li><li>Медленная зона для новичков</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 300 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-snowboarding reveal" id="sb-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Сноубординг</span><span class="window-chip">5.5 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Сноуборд-парк «Джамп-Лайн»</h2>
+    <p class="bio">Парк с трамплинами, рейлами и кикером для прогресса. Есть пологая зона для новичков и инструкторы по фристайлу.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Зимний сезон</span>
+      <span class="tag">Западный парк</span>
+    </div>
+    <ul class="venue-features"><li>Трамплины и рейлы</li><li>Прокат снаряжения</li><li>Инструкторы</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 2000 ₽/день</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-snowboarding reveal" id="sb-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Сноубординг</span><span class="window-chip">4.8 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Склон «Белый дракон»</h2>
+    <p class="bio">Подготовленная трасса длиной 900 метров с бугельным подъёмником. Два уровня сложности — от пологого учебного до крутого скоростного участка.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Зимний сезон</span>
+      <span class="tag">Северный квартал</span>
+    </div>
+    <ul class="venue-features"><li>Бугельный подъёмник</li><li>Ратрак каждый день</li><li>Прокат бордов и лыж</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 2500 ₽/день</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-snowboarding reveal" id="sb-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Сноубординг</span><span class="window-chip">2.2 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Крытый сноуборд-центр «Вершина»</h2>
+    <p class="bio">Крытый склон 400 метров с кресельным подъёмником и зоной трамплинов. Снег поддерживают круглый год — кататься можно даже летом.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Арена-Сити</span>
+    </div>
+    <ul class="venue-features"><li>Крытый склон 400 м</li><li>Кресельный подъёмник</li><li>Школа фристайла</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 1800 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-snowboarding reveal" id="sb-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Сноубординг</span><span class="window-chip">4.1 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Сноу-парк «Айс-Флоу»</h2>
+    <p class="bio">Крытый парк с джиб-зоной, рейлами и трассой для тюбинга. Прокат полного комплекта снаряжения прямо в здании.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Северный квартал</span>
+    </div>
+    <ul class="venue-features"><li>Джиб-зона и рейлы</li><li>Тюбинговая трасса</li><li>Полный прокат</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 1500 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-snowboarding reveal" id="sb-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Сноубординг</span><span class="window-chip">6.8 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Снежный комплекс «Снегирь»</h2>
+    <p class="bio">Тёплый крытый комплекс с трассой 700 метров, вечерним освещением и инструкторами сноуборда для первого спуска.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Западный парк</span>
+    </div>
+    <ul class="venue-features"><li>Трасса 700 м</li><li>Вечернее освещение</li><li>Инструкторы сноуборда</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 2200 ₽/день</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-hockey reveal" id="hk-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Хоккей</span><span class="window-chip">1.1 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Ледовая арена «Тайфун»</h2>
+    <p class="bio">Крытая арена с профессиональным льдом для хоккея: борта, разметка и трибуны на тысячу зрителей. Аренда льда для команд и любителей.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Арена-Сити</span>
+    </div>
+    <ul class="venue-features"><li>Профессиональные борта</li><li>Трибуны на 1000 мест</li><li>Раздевалки команд</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 1500 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-hockey reveal" id="hk-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Хоккей</span><span class="window-chip">2.9 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Хоккейный центр «Буран»</h2>
+    <p class="bio">Вторая арена города с европейской коробкой и системой ухода за льдом. Утренние прокаты и вечерние любительские лиги.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Олимпийский б-р</span>
+    </div>
+    <ul class="venue-features"><li>Европейская коробка</li><li>Прокат экипировки</li><li>Любительская лига</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 1300 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-hockey reveal" id="hk-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Хоккей</span><span class="window-chip">2.6 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Арена «Ледовый легион»</h2>
+    <p class="bio">Две ледовые площадки под одной крышей: тренировочная и игровая. Школа вратарей и магазин экипировки в фойе.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Северный квартал</span>
+    </div>
+    <ul class="venue-features"><li>Две ледовые площадки</li><li>Школа вратарей</li><li>Магазин экипировки</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 1200 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-hockey reveal" id="hk-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Хоккей</span><span class="window-chip">0.9 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Ледовый дворец «Победа»</h2>
+    <p class="bio">Дворец с полноразмерной коробкой 60×26, ночными тренировками и трибунами на 500 зрителей.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Арена-Сити</span>
+    </div>
+    <ul class="venue-features"><li>Коробка 60×26</li><li>Ночные тренировки</li><li>Трибуны на 500 мест</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 1600 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-hockey reveal" id="hk-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Хоккей</span><span class="window-chip">3.5 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Центр «Хоккей-Мастер»</h2>
+    <p class="bio">Центр индивидуальных тренировок: раскатки команд, отработка бросков и полный прокат экипировки.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Олимпийский б-р</span>
+    </div>
+    <ul class="venue-features"><li>Индивидуальные тренировки</li><li>Раскатки команд</li><li>Прокат полной экипировки</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 1100 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skiing reveal" id="si-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Лыжи</span><span class="window-chip">6.0 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Лыжная база «Северная петля»</h2>
+    <p class="bio">База с подготовленной лыжнёй на 5 и 10 км, прокатом лыж и тёплой раздевалкой. Классика или конёк — выбирай свой стиль.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Зимний сезон</span>
+      <span class="tag">Западный парк</span>
+    </div>
+    <ul class="venue-features"><li>Лыжня 5 и 10 км</li><li>Прокат лыж</li><li>Тёплая раздевалка</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 900 ₽/день</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skiing reveal" id="si-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Лыжи</span><span class="window-chip">1.6 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Крытый горнолыжный центр «Снежный край»</h2>
+    <p class="bio">Крытая трасса 350 метров с подъёмником и школой карвинга. Катание не зависит от погоды и времени года.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Арена-Сити</span>
+    </div>
+    <ul class="venue-features"><li>Крытая трасса 350 м</li><li>Подъёмник</li><li>Школа карвинга</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 1900 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skiing reveal" id="si-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Лыжи</span><span class="window-chip">3.8 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Лыжная база «Полярная звезда»</h2>
+    <p class="bio">Тёплая база с раздевалкой, прокатом лыж и подготовленной лыжнёй на 3 и 7 км с вечерним освещением.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Зимний сезон</span>
+      <span class="tag">Северный квартал</span>
+    </div>
+    <ul class="venue-features"><li>Лыжня 3 и 7 км</li><li>Вечернее освещение</li><li>Тёплая раздевалка</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 950 ₽/день</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skiing reveal" id="si-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Лыжи</span><span class="window-chip">7.2 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Трасса «Морозная долина»</h2>
+    <p class="bio">Лыжня на 15 км по заснеженной долине с пунктом проката и кафе «У камина» на финише.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Открытая</span>
+      <span class="tag vbadge season">Зимний сезон</span>
+      <span class="tag">Западный парк</span>
+    </div>
+    <ul class="venue-features"><li>Лыжня 15 км</li><li>Пункт проката</li><li>Кафе «У камина»</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 800 ₽/день</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skiing reveal" id="si-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Лыжи</span><span class="window-chip">2.4 км</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Ски-центр «Ледниковый»</h2>
+    <p class="bio">Крытый ски-центр с пологим склоном 300 метров для новичков и прокатом лыж и сноубордов.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Крытая</span>
+      <span class="tag vbadge season">Круглый год</span>
+      <span class="tag">Арена-Сити</span>
+    </div>
+    <ul class="venue-features"><li>Склон 300 м для новичков</li><li>Прокат лыж и сноубордов</li><li>Инструкторы</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>от 2000 ₽/час</span></span>
+      
+    </div>
+  </div>
+</article>
+  </div>
+  
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand"><span class="brand-mark">N</span><span class="brand-name">NextMove</span><span class="brand-badge">PRO</span></div>
+    <p class="footer-note">Статический сайт на HTML и CSS — без Python и JavaScript.</p>
+    <div class="footer-links">
+      <a href="beginners.html">Новичкам</a>
+      <a href="facts.html">Факты</a>
+      <a href="about.html">О создателе</a>
+    </div>
+    <div class="footer-copy">© 2027 NextMove · Loik Nuramhadzoda</div>
+  </div>
+</footer>
+
+
+
+<label class="backdrop" for="navToggle" aria-hidden="true"></label>
+<aside class="mobile-menu" id="mobileMenu" aria-label="Меню">
+  <div class="mm-head">
+    <a class="brand" href="index.html"><span class="brand-mark">N</span><span class="brand-name">NextMove</span><span class="brand-badge">PRO</span></a>
+    <label class="icon-btn" for="navToggle" aria-label="Закрыть">✕</label>
+  </div>
+  <nav class="mm-nav" aria-label="Мобильная навигация">
+    
+    <a class="mm-link" href="index.html">Игроки</a>
+    
+    <a class="mm-link active" href="venues.html">Площадки</a>
+    
+    <a class="mm-link" href="tournaments.html">Турниры</a>
+    
+    
+    
+    <a class="mm-link" href="beginners.html">Новичкам</a>
+    
+    <a class="mm-link" href="facts.html">Факты о спорте</a>
+    
+    
+    
+    <a class="mm-link" href="profile.html">Профиль</a>
+    
+    <a class="mm-link" href="about.html">О создателе</a>
+    
+  </nav>
+  <div class="mm-controls">
+    
+    
+    <div class="mm-row">
+      <span class="control-label">Цветовые темы</span>
+      <div class="mm-themes">
+        
+        <a class="theme-opt" href="#theme-lime-dark" title="lime-dark" aria-label="lime-dark" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-violet-dark" title="violet-dark" aria-label="violet-dark" style="background:linear-gradient(135deg,#0e0b14 50%,#a78bfa 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-ocean-dark" title="ocean-dark" aria-label="ocean-dark" style="background:linear-gradient(135deg,#08131a 50%,#4dd0e1 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-mint-light" title="mint-light" aria-label="mint-light" style="background:linear-gradient(135deg,#f2f4ee 50%,#173f2b 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-sunset-light" title="sunset-light" aria-label="sunset-light" style="background:linear-gradient(135deg,#faf3ec 50%,#c2410c 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-rose-light" title="rose-light" aria-label="rose-light" style="background:linear-gradient(135deg,#fbf2f4 50%,#be185d 50%)"></a>
+        
       </div>
     </div>
-
-    <div class="grid grid-venues venues-grid">
-      <article class="venue-card theme-volleyball sport-volleyball" id="v-karasuno">
-        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Волейбол</span><span class="window-chip">0.4 км</span></div></div>
-        <div class="card-body">
-          <h2 class="player-name">Зал «Карасуно» №2</h2>
-          <p class="bio">Крытый паркет · LED-зал до 23:00</p>
-          <p class="bio">Мячи Mikasa, сетка 2.43 м</p>
-          <div class="book-row"><span class="slots">2 свободных окна сегодня</span><label class="book-btn"><input class="book-input" type="checkbox"><span class="book-now">Забронировать</span><span class="booked">Занято вами</span></label></div>
-        </div>
-      </article>
-      <article class="venue-card theme-football sport-football" id="v-bluelock">
-        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Футбол</span><span class="window-chip">0.7 км</span></div></div>
-        <div class="card-body">
-          <h2 class="player-name">Арена «Синий Лок» 5×5</h2>
-          <p class="bio">Искусственный газон Pro · Прожекторы 24/7</p>
-          <p class="bio">Манишки, мячи и душевые</p>
-          <div class="book-row"><span class="slots">1 вечерний слот 20:00</span><label class="book-btn"><input class="book-input" type="checkbox"><span class="book-now">Забронировать</span><span class="booked">Занято вами</span></label></div>
-        </div>
-      </article>
-      <article class="venue-card theme-basketball sport-basketball" id="v-seirin">
-        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Баскетбол</span><span class="window-chip">0.9 км</span></div></div>
-        <div class="card-body">
-          <h2 class="player-name">Корт «Сейрин» 3×3</h2>
-          <p class="bio">Прорезиненный стрит-корт · Освещение до 23:00</p>
-          <p class="bio">3 кольца, табло счёта</p>
-          <div class="book-row"><span class="slots">Открыт вход без записи</span><label class="book-btn"><input class="book-input" type="checkbox"><span class="book-now">Забронировать</span><span class="booked">Занято вами</span></label></div>
-        </div>
-      </article>
-      <article class="venue-card theme-tennis sport-tennis" id="v-olymp">
-        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Теннис</span><span class="window-chip">1.7 км</span></div></div>
-        <div class="card-body">
-          <h2 class="player-name">Теннис-клуб «Олимп»</h2>
-          <p class="bio">Открытый хард US Open · Мачты до 22:00</p>
-          <p class="bio">Аренда ракеток и корзины мячей</p>
-          <div class="book-row"><span class="slots">3 корта свободно утром</span><label class="book-btn"><input class="book-input" type="checkbox"><span class="book-now">Забронировать</span><span class="booked">Занято вами</span></label></div>
-        </div>
-      </article>
-      <article class="venue-card theme-volleyball sport-volleyball">
-        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Волейбол</span><span class="window-chip">2.1 км</span></div></div>
-        <div class="card-body">
-          <h2 class="player-name">СК «Некома» (Зал Б)</h2>
-          <p class="bio">Спортивный линолеум Taraflex · Дневной свет + LED</p>
-          <p class="bio">Раздевалки, трибуна на 40 мест</p>
-          <div class="book-row"><span class="slots">Свободно в субботу 12:00</span><label class="book-btn"><input class="book-input" type="checkbox"><span class="book-now">Забронировать</span><span class="booked">Занято вами</span></label></div>
-        </div>
-      </article>
-      <article class="venue-card theme-football sport-football">
-        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Футбол</span><span class="window-chip">2.5 км</span></div></div>
-        <div class="card-body">
-          <h2 class="player-name">Манеж «Страйкер» 6×6</h2>
-          <p class="bio">Крытый манеж без ветра · LED 500 люкс</p>
-          <p class="bio">Электронное табло, вода</p>
-          <div class="book-row"><span class="slots">2 окна завтра вечером</span><label class="book-btn"><input class="book-input" type="checkbox"><span class="book-now">Забронировать</span><span class="booked">Занято вами</span></label></div>
-        </div>
-      </article>
+    <div class="mm-row">
+      <span class="control-label">Language / Язык</span>
+      <div class="lang-control">
+        <a class="lang-btn active" href="venues.html">RU</a>
+        <a class="lang-btn" href="en/venues.html">EN</a>
+      </div>
     </div>
-</section>
-</main>
+  </div>
+</aside>
 </body>
 </html>

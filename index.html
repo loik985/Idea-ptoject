@@ -1,16 +1,17 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="lime-dark" data-season="offseason" data-lang="ru">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NextMove — Игроки рядом</title>
+<title>NextMove — Игроки готовы к матчу</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Public+Sans:wght@400;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="static/css/style.css">
 </head>
-<body>
-<input class="theme-toggle-input" type="checkbox" id="themeToggle" aria-label="Переключить цветовую тему">
+<body data-page="index"><span class="theme-anchor" id="theme-lime-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-violet-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-ocean-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-mint-light" aria-hidden="true"></span><span class="theme-anchor" id="theme-sunset-light" aria-hidden="true"></span><span class="theme-anchor" id="theme-rose-light" aria-hidden="true"></span>
+<input type="checkbox" id="navToggle" class="page-input" aria-hidden="true" tabindex="-1">
+
 <header class="site-header">
   <div class="container header-top">
     <a class="brand" href="index.html">
@@ -18,165 +19,307 @@
       <span class="brand-name">NextMove</span>
       <span class="brand-badge">PRO</span>
     </a>
-    <div class="header-meta"><span>ЦЕНТР И ПАРК</span><span>·</span><b>3 КМ</b></div>
+    
     <div class="header-actions">
-      <label class="theme-toggle" for="themeToggle" title="Переключить светлую или тёмную тему">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3.5"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path></svg>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"></path></svg>
-        <span class="theme-toggle-thumb" aria-hidden="true"></span>
-      </label>
-      <a class="btn btn-primary" href="create.html">Создать игру</a>
+      
+      <div class="lang-control">
+        <a class="lang-btn active" href="index.html">RU</a>
+        <a class="lang-btn" href="en/index.html">EN</a>
+      </div>
+      <details class="palette-control">
+        <summary class="palette-btn" title="Цветовые темы" aria-label="Цветовые темы">
+          <span class="palette-dot" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)" aria-hidden="true"></span>
+        </summary>
+        <div class="palette-pop">
+          
+          <a class="theme-opt" href="#theme-lime-dark" title="lime-dark" aria-label="lime-dark" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-violet-dark" title="violet-dark" aria-label="violet-dark" style="background:linear-gradient(135deg,#0e0b14 50%,#a78bfa 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-ocean-dark" title="ocean-dark" aria-label="ocean-dark" style="background:linear-gradient(135deg,#08131a 50%,#4dd0e1 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-mint-light" title="mint-light" aria-label="mint-light" style="background:linear-gradient(135deg,#f2f4ee 50%,#173f2b 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-sunset-light" title="sunset-light" aria-label="sunset-light" style="background:linear-gradient(135deg,#faf3ec 50%,#c2410c 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-rose-light" title="rose-light" aria-label="rose-light" style="background:linear-gradient(135deg,#fbf2f4 50%,#be185d 50%)"></a>
+          
+        </div>
+      </details>
+      
+      <label class="burger" for="navToggle" aria-label="Меню"><span></span><span></span><span></span></label>
     </div>
   </div>
   <nav class="main-nav" aria-label="Основная навигация">
-    <div class="container nav-inner"><a class="nav-link active" href="index.html">Игроки</a><a class="nav-link" href="venues.html">Площадки</a><a class="nav-link" href="tournaments.html">Турниры</a><a class="nav-link" href="create.html">Создать игру</a><a class="nav-link" href="beginners.html">Новичкам</a><a class="nav-link" href="facts.html">Факты о спорте</a><a class="nav-link" href="profile.html">Профиль</a><a class="nav-link" href="about.html">О создателе</a></div>
+    <div class="container nav-inner">
+      
+      <a class="nav-link active" href="index.html">Игроки</a>
+      
+      <a class="nav-link" href="venues.html">Площадки</a>
+      
+      <a class="nav-link" href="tournaments.html">Турниры</a>
+      
+      
+      
+      <a class="nav-link" href="beginners.html">Новичкам</a>
+      
+      <a class="nav-link" href="facts.html">Факты о спорте</a>
+      
+      
+      
+      <a class="nav-link" href="profile.html">Профиль</a>
+      
+      <a class="nav-link" href="about.html">О создателе</a>
+      
+    </div>
   </nav>
 </header>
+
+
+
+
+
 <main class="container">
+
 <section class="players-page">
-<input class="filter-input" type="radio" name="sport" id="sport-all" checked>
-    <input class="filter-input" type="radio" name="sport" id="sport-volleyball">
-    <input class="filter-input" type="radio" name="sport" id="sport-football">
-    <input class="filter-input" type="radio" name="sport" id="sport-basketball">
-    <input class="filter-input" type="radio" name="sport" id="sport-tennis">
-    <input class="filter-input" type="radio" name="freenow" id="free-all" checked>
-    <input class="filter-input" type="radio" name="freenow" id="free-now">
-
-    <div class="page-head">
-      <div>
-        <h1 class="page-title">Игроки готовы к матчу</h1>
-        <p class="page-sub">Локальные игроки рядом с вами. Выберите вид спорта и позовите в игру.</p>
-      </div>
-      <span class="page-note">6 ИГРОКОВ НА ПЛОЩАДКАХ</span>
+  <div class="page-head reveal">
+    <div>
+      <h1 class="page-title">Игроки готовы к матчу</h1>
+      <p class="page-sub">Локальные игроки рядом с вами, их виды спорта и любимые площадки.</p>
     </div>
+    <div class="flash-line">
+      
+      <span class="page-note">10 ИГРОКОВ НА ПЛОЩАДКАХ</span>
+    </div>
+  </div>
 
-    <div class="filter-bar">
-      <div class="filter-group" role="group" aria-label="Фильтр по виду спорта">
-        <label class="filter-chip" data-filter="all" for="sport-all">Все виды</label>
-        <label class="filter-chip" data-filter="volleyball" for="sport-volleyball">Волейбол</label>
-        <label class="filter-chip" data-filter="football" for="sport-football">Футбол</label>
-        <label class="filter-chip" data-filter="basketball" for="sport-basketball">Баскетбол</label>
-        <label class="filter-chip" data-filter="tennis" for="sport-tennis">Теннис</label>
+  
+
+  
+  <div class="grid grid-players player-grid" id="playerGrid">
+    <article class="player-card theme-volleyball sport-volleyball free-now reveal">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Волейбол · Haikyu!!</span><span class="window-chip">Сегодня 19:00</span>
+  </div></div>
+  <div class="card-body">
+    <div class="player-head"><img class="avatar" src="static/assets/avatars/maya/portrait.jpg" alt="Мая Лин" width="58" height="58"><div><h2 class="player-name">Мая Лин</h2><p class="player-meta">Парковый район · 0.4 км</p></div></div>
+    <p class="bio">Ищу связующего или доигровщика на пару динамичных партий 4×4.</p>
+    <div class="tag-row"><span class="tag">Связующий</span><span class="tag">Средний+</span></div>
+    <div class="card-foot"><span class="venue-line"><span>Зал «Карасуно» №2</span></span></div>
+  </div>
+</article><article class="player-card theme-football sport-football free-now reveal">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Футбол · Blue Lock</span><span class="window-chip">Сегодня 20:00</span>
+  </div></div>
+  <div class="card-body">
+    <div class="player-head"><img class="avatar" src="static/assets/avatars/tomas/portrait.jpg" alt="Томас Вега" width="58" height="58"><div><h2 class="player-name">Томас Вега</h2><p class="player-meta">Арена-Сити · 0.7 км</p></div></div>
+    <p class="bio">Нужен быстрый форвард на вечерний матч 5×5 в одно касание.</p>
+    <div class="tag-row"><span class="tag">5×5 · Форвард</span><span class="tag">Высокий темп</span></div>
+    <div class="card-foot"><span class="venue-line"><span>Арена «Синий Лок» 5×5</span></span></div>
+  </div>
+</article><article class="player-card theme-basketball sport-basketball free-now reveal">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Баскетбол · Куроко</span><span class="window-chip">Сегодня 18:30</span>
+  </div></div>
+  <div class="card-body">
+    <div class="player-head"><img class="avatar" src="static/assets/avatars/marcus/portrait.jpg" alt="Маркус Коул" width="58" height="58"><div><h2 class="player-name">Маркус Коул</h2><p class="player-meta">Южный корт · 0.9 км</p></div></div>
+    <p class="bio">Стритбол 3×3 до 21 очка. Ищем разыгрывающего с хорошим пасом.</p>
+    <div class="tag-row"><span class="tag">3×3 · ПГ</span><span class="tag">Рост 184 см</span></div>
+    <div class="card-foot"><span class="venue-line"><span>Корт «Сейрин» 3×3</span></span></div>
+  </div>
+</article><article class="player-card theme-volleyball sport-volleyball not-free reveal">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Волейбол · Haikyu!!</span><span class="window-chip">Завтра 14:00</span>
+  </div></div>
+  <div class="card-body">
+    <div class="player-head"><img class="avatar" src="static/assets/avatars/priya-final/portrait.jpg" alt="Прия Наир" width="58" height="58"><div><h2 class="player-name">Прия Наир</h2><p class="player-meta">Центр-Парк · 1.1 км</p></div></div>
+    <p class="bio">Отработка приёма и лёгкий микст 6×6 завтра днём.</p>
+    <div class="tag-row"><span class="tag">Либеро</span><span class="tag">Любитель</span></div>
+    <div class="card-foot"><span class="venue-line"><span>Зал «Карасуно» №2</span></span></div>
+  </div>
+</article><article class="player-card theme-football sport-football not-free reveal">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Футбол · Blue Lock</span><span class="window-chip">Сб 10:00</span>
+  </div></div>
+  <div class="card-body">
+    <div class="player-head"><img class="avatar" src="static/assets/avatars/kenji/portrait.jpg" alt="Кенджи Сато" width="58" height="58"><div><h2 class="player-name">Кенджи Сато</h2><p class="player-meta">Северный квартал · 1.4 км</p></div></div>
+    <p class="bio">Субботний мини-турнир 1×1 и 5×5 на выбывание. Ищем ещё двоих.</p>
+    <div class="tag-row"><span class="tag">5×5 · Хавбек</span><span class="tag">Продвинутый</span></div>
+    <div class="card-foot"><span class="venue-line"><span>Арена «Синий Лок» 5×5</span></span></div>
+  </div>
+</article><article class="player-card theme-tennis sport-tennis not-free reveal">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Теннис · Court Club</span><span class="window-chip">Вс 11:00</span>
+  </div></div>
+  <div class="card-body">
+    <div class="player-head"><img class="avatar" src="static/assets/avatars/elena-final/portrait.jpg" alt="Елена Ростова" width="58" height="58"><div><h2 class="player-name">Елена Ростова</h2><p class="player-meta">Олимпийский б-р · 1.7 км</p></div></div>
+    <p class="bio">Ищу спарринг-партнёра на пару сетов в одиночном разряде.</p>
+    <div class="tag-row"><span class="tag">1×1 · NTRP 3.5</span><span class="tag">Хард</span></div>
+    <div class="card-foot"><span class="venue-line"><span>Теннис-клуб «Олимп»</span></span></div>
+  </div>
+</article><article class="player-card theme-skating sport-skating free-now reveal">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Коньки · Лёд</span><span class="window-chip">Сегодня 18:00</span>
+  </div></div>
+  <div class="card-body">
+    <div class="player-head"><img class="avatar" src="static/assets/avatars/alisa/portrait.jpg" alt="Алиса Морозова" width="58" height="58"><div><h2 class="player-name">Алиса Морозова</h2><p class="player-meta">Центр-Парк · 0.6 км</p></div></div>
+    <p class="bio">Ищу партнёра для парного катания — уверенный базовый уровень, скольжение вперёд-назад.</p>
+    <div class="tag-row"><span class="tag">Новичок+</span><span class="tag">Парное катание</span></div>
+    <div class="card-foot"><span class="venue-line"><span>Ледовый дворец «Кристалл»</span></span></div>
+  </div>
+</article><article class="player-card theme-snowboarding sport-snowboarding free-now reveal">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Сноуборд · Склоны</span><span class="window-chip">Сб 09:00</span>
+  </div></div>
+  <div class="card-body">
+    <div class="player-head"><img class="avatar" src="static/assets/avatars/timur/portrait.jpg" alt="Тимур Горный" width="58" height="58"><div><h2 class="player-name">Тимур Горный</h2><p class="player-meta">Западный парк · 4.2 км</p></div></div>
+    <p class="bio">Собираю компанию на склон: новички и средний уровень, трасса зелёная/синяя.</p>
+    <div class="tag-row"><span class="tag">Фристайл</span><span class="tag">Средний</span></div>
+    <div class="card-foot"><span class="venue-line"><span>Сноу-парк «Вершина»</span></span></div>
+  </div>
+</article><article class="player-card theme-hockey sport-hockey not-free reveal">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Хоккей · Лёд</span><span class="window-chip">Вс 12:00</span>
+  </div></div>
+  <div class="card-body">
+    <div class="player-head"><img class="avatar" src="static/assets/avatars/denis/portrait.jpg" alt="Денис Холодов" width="58" height="58"><div><h2 class="player-name">Денис Холодов</h2><p class="player-meta">Арена-Сити · 1.9 км</p></div></div>
+    <p class="bio">Ищем вратаря и пару нападающих на товарищеский матч 3×3.</p>
+    <div class="tag-row"><span class="tag">Нападающий</span><span class="tag">Любитель</span></div>
+    <div class="card-foot"><span class="venue-line"><span>Арена «Метеор»</span></span></div>
+  </div>
+</article><article class="player-card theme-skiing sport-skiing not-free reveal">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Лыжи · Трассы</span><span class="window-chip">Сб 11:30</span>
+  </div></div>
+  <div class="card-body">
+    <div class="player-head"><img class="avatar" src="static/assets/avatars/mira/portrait.jpg" alt="Мира Снежная" width="58" height="58"><div><h2 class="player-name">Мира Снежная</h2><p class="player-meta">Северный квартал · 3.5 км</p></div></div>
+    <p class="bio">Нужна компания на лыжню 5 км, темп спокойный, новички приветствуются.</p>
+    <div class="tag-row"><span class="tag">Классика</span><span class="tag">Новичок</span></div>
+    <div class="card-foot"><span class="venue-line"><span>Лыжная база «Снегирь»</span></span></div>
+  </div>
+</article>
+  </div>
+  
+
+  <section class="map-shell reveal" aria-label="Спортивные площадки">
+    <div class="map-head"><h2 class="map-title">Спортивные площадки</h2><span class="page-note">6 АКТИВНЫЕ ТОЧКИ</span></div>
+    <div class="map-grid">
+      <div class="map-canvas">
+        <svg viewBox="0 0 480 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Спортивные площадки">
+          <rect width="480" height="320" fill="#ECEEEC"></rect>
+          <rect x="34" y="138" width="96" height="82" rx="6" fill="#DBE5DA" stroke="#BFC9BE"></rect>
+          <text x="82" y="182" text-anchor="middle" fill="#404941" font-family="Public Sans, sans-serif" font-size="11" font-weight="600">Центр-Парк</text>
+          <path d="M0 78 H480 M0 156 H480 M0 244 H480" stroke="#F8FAF8" stroke-width="5"></path>
+          <path d="M150 0 V320 M276 0 V320 M392 0 V320" stroke="#F8FAF8" stroke-width="5"></path>
+          <path d="M0 78 H480 M0 156 H480 M0 244 H480 M150 0 V320 M276 0 V320 M392 0 V320" stroke="#BFC9BE" stroke-width="1"></path>
+          <text x="214" y="72" fill="#707A70" font-family="JetBrains Mono, monospace" font-size="10">ул. Спортивная</text>
+          <text x="284" y="210" fill="#707A70" font-family="JetBrains Mono, monospace" font-size="10" transform="rotate(-90 284 210)">пр. Арены</text>
+        </svg>
+        <div id="mapPins">
+          
+          <a class="venue-pin theme-volleyball" style="top:24%;left:38%" href="venues.html#vb-1">Зал «Карасуно» №2</a>
+          
+          <a class="venue-pin theme-football" style="top:52%;left:62%" href="venues.html#fb-1">Арена «Синий Лок» 5×5</a>
+          
+          <a class="venue-pin theme-basketball" style="top:70%;left:22%" href="venues.html#bb-1">Корт «Сейрин» 3×3</a>
+          
+          <a class="venue-pin theme-tennis" style="top:64%;left:72%" href="venues.html#tn-1">Теннис-клуб «Олимп»</a>
+          
+          <a class="venue-pin theme-skating" style="top:40%;left:80%" href="venues.html#sk-1">Ледовый дворец «Кристалл»</a>
+          
+          <a class="venue-pin theme-hockey" style="top:78%;left:30%" href="venues.html#hk-1">Ледовая арена «Тайфун»</a>
+          
+        </div>
       </div>
-      <div class="filter-group" role="group" aria-label="Доступность">
-        <label class="filter-chip" data-free="all" for="free-all">Все</label>
-        <label class="filter-chip" data-free="now" for="free-now">Свободен сейчас</label>
+      <div class="map-preview">
+        <div>
+          <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;margin-bottom:8px"><h3 class="preview-title">Зал «Карасуно» №2</h3><span class="preview-badge">0.4 км</span></div>
+          <p class="preview-note">Легендарный зал, где «вороньё» разгоняется до предела. Паркет, сетка 2,43 м и знаменитые мячи Mikasa — здесь начинаются большие связки.</p>
+        </div>
+        <div class="preview-foot">
+          <div><strong>Мая Лин</strong><div class="player-meta">Сегодня 19:00</div></div>
+          
+        </div>
       </div>
     </div>
+  </section>
 
-    <div class="grid grid-players player-grid">
-      <article class="player-card theme-volleyball sport-volleyball free-now">
-        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Волейбол · Haikyu!!</span><span class="window-chip">Сегодня 19:00</span></div></div>
-        <div class="card-body">
-          <div class="player-head"><img class="avatar" src="assets/avatars/maya/portrait.jpg" alt="Фото Маи Лин" width="58" height="58"><div><h2 class="player-name">Мая Лин</h2><p class="player-meta">Парковый район · 0.4 км</p></div></div>
-          <p class="bio">Ищу связующего или доигровщика на пару динамичных партий 4×4.</p>
-          <div class="tag-row"><span class="tag">Связующий</span><span class="tag">Средний+</span></div>
-          <div class="card-foot"><span class="venue-line"><span>Зал «Карасуно» №2</span></span><label class="btn btn-sport invite-btn" for="inviteModal">Позвать</label></div>
-        </div>
-      </article>
+  
+  </section>
 
-      <article class="player-card theme-football sport-football free-now">
-        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Футбол · Blue Lock</span><span class="window-chip">Сегодня 20:00</span></div></div>
-        <div class="card-body">
-          <div class="player-head"><img class="avatar" src="assets/avatars/tomas/portrait.jpg" alt="Фото Томаса Веги" width="58" height="58"><div><h2 class="player-name">Томас Вега</h2><p class="player-meta">Арена-Сити · 0.7 км</p></div></div>
-          <p class="bio">Нужен быстрый форвард на вечерний матч 5×5 в одно касание.</p>
-          <div class="tag-row"><span class="tag">5×5 · Форвард</span><span class="tag">Высокий темп</span></div>
-          <div class="card-foot"><span class="venue-line"><span>Арена «Синий Лок» 5×5</span></span><label class="btn btn-sport invite-btn" for="inviteModal">Позвать</label></div>
-        </div>
-      </article>
-
-      <article class="player-card theme-basketball sport-basketball free-now">
-        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Баскетбол · Куроко</span><span class="window-chip">Сегодня 18:30</span></div></div>
-        <div class="card-body">
-          <div class="player-head"><img class="avatar" src="assets/avatars/marcus/portrait.jpg" alt="Фото Маркуса Коула" width="58" height="58"><div><h2 class="player-name">Маркус Коул</h2><p class="player-meta">Южный корт · 0.9 км</p></div></div>
-          <p class="bio">Стритбол 3×3 до 21 очка. Ищем разыгрывающего с хорошим пасом.</p>
-          <div class="tag-row"><span class="tag">3×3 · ПГ</span><span class="tag">Рост 184 см</span></div>
-          <div class="card-foot"><span class="venue-line"><span>Корт «Сейрин» 3×3</span></span><label class="btn btn-sport invite-btn" for="inviteModal">Позвать</label></div>
-        </div>
-      </article>
-
-      <article class="player-card theme-volleyball sport-volleyball not-free">
-        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Волейбол · Haikyu!!</span><span class="window-chip">Завтра 14:00</span></div></div>
-        <div class="card-body">
-          <div class="player-head"><img class="avatar" src="assets/avatars/priya-final/portrait.jpg" alt="Фото Прии Наир" width="58" height="58"><div><h2 class="player-name">Прия Наир</h2><p class="player-meta">Центр-Парк · 1.1 км</p></div></div>
-          <p class="bio">Отработка приёма и лёгкий микст 6×6 завтра днём.</p>
-          <div class="tag-row"><span class="tag">Либеро</span><span class="tag">Любитель</span></div>
-          <div class="card-foot"><span class="venue-line"><span>Зал «Карасуно» №2</span></span><label class="btn btn-sport invite-btn" for="inviteModal">Позвать</label></div>
-        </div>
-      </article>
-
-      <article class="player-card theme-football sport-football not-free">
-        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Футбол · Blue Lock</span><span class="window-chip">Сб 10:00</span></div></div>
-        <div class="card-body">
-          <div class="player-head"><img class="avatar" src="assets/avatars/kenji/portrait.jpg" alt="Фото Кенджи Сато" width="58" height="58"><div><h2 class="player-name">Кенджи Сато</h2><p class="player-meta">Северный квартал · 1.4 км</p></div></div>
-          <p class="bio">Субботний мини-турнир 1×1 и 5×5 на выбывание. Ищем ещё двоих.</p>
-          <div class="tag-row"><span class="tag">5×5 · Хавбек</span><span class="tag">Продвинутый</span></div>
-          <div class="card-foot"><span class="venue-line"><span>Арена «Синий Лок» 5×5</span></span><label class="btn btn-sport invite-btn" for="inviteModal">Позвать</label></div>
-        </div>
-      </article>
-
-      <article class="player-card theme-tennis sport-tennis not-free">
-        <div class="banner"><div class="banner-top"><span class="sport-chip-sm">Теннис · Court Club</span><span class="window-chip">Вс 11:00</span></div></div>
-        <div class="card-body">
-          <div class="player-head"><img class="avatar" src="assets/avatars/elena-final/portrait.jpg" alt="Фото Елены Ростовой" width="58" height="58"><div><h2 class="player-name">Елена Ростова</h2><p class="player-meta">Олимпийский б-р · 1.7 км</p></div></div>
-          <p class="bio">Ищу спарринг-партнёра на пару сетов в одиночном разряде.</p>
-          <div class="tag-row"><span class="tag">1×1 · NTRP 3.5</span><span class="tag">Хард</span></div>
-          <div class="card-foot"><span class="venue-line"><span>Теннис-клуб «Олимп»</span></span><label class="btn btn-sport invite-btn" for="inviteModal">Позвать</label></div>
-        </div>
-      </article>
-    </div>
-
-    <div class="players-empty">
-      <strong>Матчи не найдены</strong>
-      <span>Сбросьте фильтр «Свободен сейчас» или выберите все виды спорта.</span>
-      <label class="btn btn-primary" for="sport-all">Сбросить фильтры</label>
-    </div>
-
-    <section class="map-shell" aria-label="Карта площадок">
-      <div class="map-head"><h2 class="map-title">Спортивные площадки</h2><span class="page-note">4 АКТИВНЫЕ ТОЧКИ</span></div>
-      <div class="map-grid">
-        <div class="map-canvas">
-          <svg viewBox="0 0 480 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Карта спортивных площадок района">
-            <rect width="480" height="320" fill="#ECEEEC"></rect>
-            <rect x="34" y="138" width="96" height="82" rx="6" fill="#DBE5DA" stroke="#BFC9BE"></rect>
-            <text x="82" y="182" text-anchor="middle" fill="#404941" font-family="Public Sans, sans-serif" font-size="11" font-weight="600">Центр-Парк</text>
-            <path d="M0 78 H480 M0 156 H480 M0 244 H480" stroke="#F8FAF8" stroke-width="5"></path>
-            <path d="M150 0 V320 M276 0 V320 M392 0 V320" stroke="#F8FAF8" stroke-width="5"></path>
-            <path d="M0 78 H480 M0 156 H480 M0 244 H480 M150 0 V320 M276 0 V320 M392 0 V320" stroke="#BFC9BE" stroke-width="1"></path>
-            <text x="214" y="72" fill="#707A70" font-family="JetBrains Mono, monospace" font-size="10">ул. Спортивная</text>
-            <text x="284" y="210" fill="#707A70" font-family="JetBrains Mono, monospace" font-size="10" transform="rotate(-90 284 210)">пр. Арены</text>
-          </svg>
-          <span class="venue-pin theme-volleyball pin-karasuno">Зал «Карасуно» (2)</span>
-          <span class="venue-pin theme-football pin-bluelock">Синий Лок 5×5 (2)</span>
-          <span class="venue-pin theme-basketball pin-seirin">Сейрин 3×3 (1)</span>
-          <span class="venue-pin theme-tennis pin-olymp">Теннис «Олимп» (1)</span>
-        </div>
-        <div class="map-preview">
-          <div>
-            <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;margin-bottom:8px"><h3 class="preview-title">Зал «Карасуно» №2</h3><span class="preview-badge">0.4 км</span></div>
-            <p class="preview-note">Крытый паркет, профессиональная сетка 2.43 м и свободные мячи Mikasa на стойке.</p>
-          </div>
-          <div class="preview-foot">
-            <div><strong>Мая Лин</strong><div class="player-meta">Сегодня 19:00</div></div>
-            <label class="btn btn-sport invite-btn" for="inviteModal">Позвать в игру</label>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <input class="modal-state" type="checkbox" id="inviteModal">
-    <div class="invite-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="invite-card">
-        <div class="modal-head">
-          <div><h2 class="modal-title" id="modalTitle">Позвать игрока</h2><p class="modal-sub">Площадка и время подставятся по выбранной карточке</p></div>
-          <label class="icon-btn" for="inviteModal" aria-label="Закрыть окно">✕</label>
-        </div>
-        <div class="field"><label for="gameSelect">Вид спорта и формат</label><select id="gameSelect" class="input"><option>Волейбол 4×4 (зал)</option><option>Футбол 5×5 (мини-поле)</option><option>Баскетбол 3×3 (стритбол)</option><option>Теннис 1×1 (хард)</option></select></div>
-        <div class="field"><label for="noteInput">Короткое сообщение</label><textarea id="noteInput" class="input" rows="3" placeholder="Привет! Буду на площадке к 19:15, возьму мяч."></textarea></div>
-        <div class="modal-actions"><label class="btn btn-ghost" for="inviteModal">Отмена</label><label class="btn btn-primary" for="inviteModal">Отправить вызов</label></div>
-      </div>
-    </div>
-</section>
 </main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand"><span class="brand-mark">N</span><span class="brand-name">NextMove</span><span class="brand-badge">PRO</span></div>
+    <p class="footer-note">Статический сайт на HTML и CSS — без Python и JavaScript.</p>
+    <div class="footer-links">
+      <a href="beginners.html">Новичкам</a>
+      <a href="facts.html">Факты</a>
+      <a href="about.html">О создателе</a>
+    </div>
+    <div class="footer-copy">© 2027 NextMove · Loik Nuramhadzoda</div>
+  </div>
+</footer>
+
+
+
+<label class="backdrop" for="navToggle" aria-hidden="true"></label>
+<aside class="mobile-menu" id="mobileMenu" aria-label="Меню">
+  <div class="mm-head">
+    <a class="brand" href="index.html"><span class="brand-mark">N</span><span class="brand-name">NextMove</span><span class="brand-badge">PRO</span></a>
+    <label class="icon-btn" for="navToggle" aria-label="Закрыть">✕</label>
+  </div>
+  <nav class="mm-nav" aria-label="Мобильная навигация">
+    
+    <a class="mm-link active" href="index.html">Игроки</a>
+    
+    <a class="mm-link" href="venues.html">Площадки</a>
+    
+    <a class="mm-link" href="tournaments.html">Турниры</a>
+    
+    
+    
+    <a class="mm-link" href="beginners.html">Новичкам</a>
+    
+    <a class="mm-link" href="facts.html">Факты о спорте</a>
+    
+    
+    
+    <a class="mm-link" href="profile.html">Профиль</a>
+    
+    <a class="mm-link" href="about.html">О создателе</a>
+    
+  </nav>
+  <div class="mm-controls">
+    
+    
+    <div class="mm-row">
+      <span class="control-label">Цветовые темы</span>
+      <div class="mm-themes">
+        
+        <a class="theme-opt" href="#theme-lime-dark" title="lime-dark" aria-label="lime-dark" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-violet-dark" title="violet-dark" aria-label="violet-dark" style="background:linear-gradient(135deg,#0e0b14 50%,#a78bfa 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-ocean-dark" title="ocean-dark" aria-label="ocean-dark" style="background:linear-gradient(135deg,#08131a 50%,#4dd0e1 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-mint-light" title="mint-light" aria-label="mint-light" style="background:linear-gradient(135deg,#f2f4ee 50%,#173f2b 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-sunset-light" title="sunset-light" aria-label="sunset-light" style="background:linear-gradient(135deg,#faf3ec 50%,#c2410c 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-rose-light" title="rose-light" aria-label="rose-light" style="background:linear-gradient(135deg,#fbf2f4 50%,#be185d 50%)"></a>
+        
+      </div>
+    </div>
+    <div class="mm-row">
+      <span class="control-label">Language / Язык</span>
+      <div class="lang-control">
+        <a class="lang-btn active" href="index.html">RU</a>
+        <a class="lang-btn" href="en/index.html">EN</a>
+      </div>
+    </div>
+  </div>
+</aside>
 </body>
 </html>

@@ -1,215 +1,251 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="lime-dark" data-season="offseason" data-lang="ru">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NextMove — Помощь начинающим</title>
+<title>NextMove — Новичкам</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Public+Sans:wght@400;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="static/css/style.css">
 </head>
-<body>
-<input class="theme-toggle-input" type="checkbox" id="themeToggle" aria-label="Переключить цветовую тему">
+<body data-page="beginners"><span class="theme-anchor" id="theme-lime-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-violet-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-ocean-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-mint-light" aria-hidden="true"></span><span class="theme-anchor" id="theme-sunset-light" aria-hidden="true"></span><span class="theme-anchor" id="theme-rose-light" aria-hidden="true"></span>
+<input type="checkbox" id="navToggle" class="page-input" aria-hidden="true" tabindex="-1">
+
 <header class="site-header">
   <div class="container header-top">
-    <a class="brand" href="index.html"><span class="brand-mark">N</span><span class="brand-name">NextMove</span><span class="brand-badge">PRO</span></a>
-    <div class="header-meta"><span>ГАЙД ДЛЯ НОВИЧКОВ</span></div>
+    <a class="brand" href="index.html">
+      <span class="brand-mark">N</span>
+      <span class="brand-name">NextMove</span>
+      <span class="brand-badge">PRO</span>
+    </a>
+    
     <div class="header-actions">
-      <label class="theme-toggle" for="themeToggle" title="Переключить светлую или тёмную тему">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3.5"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"></path></svg>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"></path></svg>
-        <span class="theme-toggle-thumb" aria-hidden="true"></span>
-      </label>
-      <a class="btn btn-primary" href="create.html">Создать игру</a>
+      
+      <div class="lang-control">
+        <a class="lang-btn active" href="beginners.html">RU</a>
+        <a class="lang-btn" href="en/beginners.html">EN</a>
+      </div>
+      <details class="palette-control">
+        <summary class="palette-btn" title="Цветовые темы" aria-label="Цветовые темы">
+          <span class="palette-dot" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)" aria-hidden="true"></span>
+        </summary>
+        <div class="palette-pop">
+          
+          <a class="theme-opt" href="#theme-lime-dark" title="lime-dark" aria-label="lime-dark" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-violet-dark" title="violet-dark" aria-label="violet-dark" style="background:linear-gradient(135deg,#0e0b14 50%,#a78bfa 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-ocean-dark" title="ocean-dark" aria-label="ocean-dark" style="background:linear-gradient(135deg,#08131a 50%,#4dd0e1 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-mint-light" title="mint-light" aria-label="mint-light" style="background:linear-gradient(135deg,#f2f4ee 50%,#173f2b 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-sunset-light" title="sunset-light" aria-label="sunset-light" style="background:linear-gradient(135deg,#faf3ec 50%,#c2410c 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-rose-light" title="rose-light" aria-label="rose-light" style="background:linear-gradient(135deg,#fbf2f4 50%,#be185d 50%)"></a>
+          
+        </div>
+      </details>
+      
+      <label class="burger" for="navToggle" aria-label="Меню"><span></span><span></span><span></span></label>
     </div>
   </div>
   <nav class="main-nav" aria-label="Основная навигация">
-    <div class="container nav-inner"><a class="nav-link" href="index.html">Игроки</a><a class="nav-link" href="venues.html">Площадки</a><a class="nav-link" href="tournaments.html">Турниры</a><a class="nav-link" href="create.html">Создать игру</a><a class="nav-link active" href="beginners.html">Новичкам</a><a class="nav-link" href="facts.html">Факты о спорте</a><a class="nav-link" href="profile.html">Профиль</a><a class="nav-link" href="about.html">О создателе</a></div>
+    <div class="container nav-inner">
+      
+      <a class="nav-link" href="index.html">Игроки</a>
+      
+      <a class="nav-link" href="venues.html">Площадки</a>
+      
+      <a class="nav-link" href="tournaments.html">Турниры</a>
+      
+      
+      
+      <a class="nav-link active" href="beginners.html">Новичкам</a>
+      
+      <a class="nav-link" href="facts.html">Факты о спорте</a>
+      
+      
+      
+      <a class="nav-link" href="profile.html">Профиль</a>
+      
+      <a class="nav-link" href="about.html">О создателе</a>
+      
+    </div>
   </nav>
 </header>
+
+
+
+
+
 <main class="container">
+
 <section>
-  <div class="page-head">
-    <div><h1 class="page-title">Помощь начинающим</h1><p class="page-sub">Выберите игру: внутри 10 практических советов и 10 вопросов для самопроверки. Ответы раскрываются одним нажатием.</p></div>
-    <span class="page-note">40 СОВЕТОВ · 40 ВОПРОСОВ</span>
+  <div class="page-head reveal">
+    <div>
+      <h1 class="page-title">Новичкам</h1>
+      <p class="page-sub">Гайды, советы, вопросы и видео-уроки по каждому виду спорта.</p>
+    </div>
+    
   </div>
-  <input class="filter-input" type="radio" name="guide" id="guide-volleyball" checked>
-  <input class="filter-input" type="radio" name="guide" id="guide-football">
-  <input class="filter-input" type="radio" name="guide" id="guide-basketball">
-  <input class="filter-input" type="radio" name="guide" id="guide-tennis">
-  <div class="guide-tabs" role="tablist" aria-label="Вид спорта">
-    <label class="gt theme-volleyball" data-gt="volleyball" for="guide-volleyball">Волейбол</label>
-    <label class="gt theme-football" data-gt="football" for="guide-football">Футбол</label>
-    <label class="gt theme-basketball" data-gt="basketball" for="guide-basketball">Баскетбол</label>
-    <label class="gt theme-tennis" data-gt="tennis" for="guide-tennis">Теннис</label>
+
+  <div class="guide-tabs reveal" id="guideTabs" role="tablist" aria-label="Новичкам">
+    
+    <a class="gt theme-volleyball active" href="beginners.html">Волейбол</a>
+    
+    <a class="gt theme-football" href="beginners-football.html">Футбол</a>
+    
+    <a class="gt theme-basketball" href="beginners-basketball.html">Баскетбол</a>
+    
+    <a class="gt theme-tennis" href="beginners-tennis.html">Теннис</a>
+    
+    <a class="gt theme-skating" href="beginners-skating.html">Катание на коньках</a>
+    
+    <a class="gt theme-snowboarding" href="beginners-snowboarding.html">Сноубординг</a>
+    
+    <a class="gt theme-hockey" href="beginners-hockey.html">Хоккей</a>
+    
+    <a class="gt theme-skiing" href="beginners-skiing.html">Лыжи</a>
+    
   </div>
-  <div class="guide-panels">
-    <div class="guide-panel theme-volleyball" data-guide="volleyball">
-      <div class="guide-grid">
-        <section class="guide-card card">
-          <div class="guide-section-head"><div><p class="section-kicker">ПЕРВЫЙ ВЫХОД НА ПЛОЩАДКУ</p><h2 class="guide-title">10 советов по волейболу</h2></div><span class="guide-badge">4×4 · НОВИЧОК</span></div>
-          <p class="guide-intro">Сначала научитесь стабильно принимать мяч и договариваться с партнёрами. Сильный удар придёт позже.</p>
-          <ol class="tips-list">
-            <li class="step"><div><strong>Разомнитесь до первой подачи</strong><span>Уделите 7–10 минут плечам, кистям, коленям и голеностопу, затем выполните несколько лёгких перебросов.</span></div></li>
-            <li class="step"><div><strong>Держите готовую стойку</strong><span>Колени согнуты, стопы на ширине плеч, корпус слегка наклонён вперёд, руки свободны перед собой.</span></div></li>
-            <li class="step"><div><strong>Принимайте мяч предплечьями</strong><span>Соедините руки, выпрямите локти и сформируйте ровную платформу — не бейте по мячу кистями.</span></div></li>
-            <li class="step"><div><strong>Сначала двигайте ноги</strong><span>Занимайте позицию за мячом до касания, чтобы не тянуться к нему руками в последний момент.</span></div></li>
-            <li class="step"><div><strong>Громко называйте свой мяч</strong><span>Короткое «Я!» или «Мой!» помогает избежать столкновений и показывает партнёрам, что приём на вас.</span></div></li>
-            <li class="step"><div><strong>Направляйте первый пас к связующему</strong><span>Не пытайтесь сразу отправить мяч сопернику: спокойный пас вперёд и вверх даёт команде время.</span></div></li>
-            <li class="step"><div><strong>Начните с надёжной подачи</strong><span>Используйте нижнюю подачу и цельтесь в свободную зону. Десять точных подач полезнее одной сильной.</span></div></li>
-            <li class="step"><div><strong>Не переходите под сеткой</strong><span>После блока или атаки приземляйтесь на своей стороне и следите за ногами соперников.</span></div></li>
-            <li class="step"><div><strong>Страхуйте партнёров</strong><span>Когда кто-то принимает или атакует, займите свободную зону рядом и будьте готовы к отскоку.</span></div></li>
-            <li class="step"><div><strong>Заканчивайте игру спокойно</strong><span>Сделайте лёгкую растяжку, выпейте воды и поблагодарите команду — хорошая атмосфера важнее результата.</span></div></li>
-          </ol>
-        </section>
-        <aside class="guide-card card">
-          <h2 class="guide-title">Чек-лист перед выходом</h2>
-          <div class="gear"><label><input type="checkbox" checked>Кроссовки со светлой немаркой подошвой</label><label><input type="checkbox">Наколенники для защиты</label><label><input type="checkbox">Бутылка воды 0,5–1 л</label><label><input type="checkbox">Удобная футболка и шорты</label><label><input type="checkbox">Полотенце и сменная майка</label></div>
-          <div class="guide-foot"><span class="bio">Готовы попробовать?</span><a class="btn btn-primary" href="index.html">Найти партнёра</a></div>
-        </aside>
-      </div>
-      <section class="qa-card card">
-        <div class="qa-head"><div><p class="section-kicker">САМОПРОВЕРКА</p><h2 class="guide-title">10 вопросов о волейболе</h2></div><span class="guide-badge">НАЖМИТЕ, ЧТОБЫ УЗНАТЬ ОТВЕТ</span></div>
-        <div class="qa-list">
-          <details class="question-card"><summary><span class="qa-number">01</span><span>Какова высота мужской сетки?</span></summary><p>2,43 м. Для женских соревнований стандартная высота — 2,24 м.</p></details>
-          <details class="question-card"><summary><span class="qa-number">02</span><span>Сколько касаний есть у команды?</span></summary><p>До трёх касаний для возврата мяча, не считая блока.</p></details>
-          <details class="question-card"><summary><span class="qa-number">03</span><span>Чем правильно принимать мяч снизу?</span></summary><p>Предплечьями, собранными в ровную платформу, с движением от ног и корпуса.</p></details>
-          <details class="question-card"><summary><span class="qa-number">04</span><span>Что делает либеро?</span></summary><p>Специализируется на приёме и защите в задней линии, не блокирует и не завершает атаку выше верхнего края сетки.</p></details>
-          <details class="question-card"><summary><span class="qa-number">05</span><span>Когда команды переходят по ротации?</span></summary><p>После того как команда отбирает право подачи у соперника, игроки перемещаются на одну позицию по часовой стрелке.</p></details>
-          <details class="question-card"><summary><span class="qa-number">06</span><span>Можно ли касаться сетки?</span></summary><p>Касание сетки во время игрового действия или вмешательство в розыгрыш считается ошибкой.</p></details>
-          <details class="question-card"><summary><span class="qa-number">07</span><span>Сколько очков нужно для победы в партии?</span></summary><p>Обычно 25 очков с преимуществом минимум в два очка; решающая партия часто играется до 15.</p></details>
-          <details class="question-card"><summary><span class="qa-number">08</span><span>Что означает формат 4×4?</span></summary><p>На площадке одновременно играют четыре человека с каждой стороны.</p></details>
-          <details class="question-card"><summary><span class="qa-number">09</span><span>Куда лучше направить первый пас?</span></summary><p>К связующему вперёд и вверх, чтобы команда могла организовать вторую передачу и атаку.</p></details>
-          <details class="question-card"><summary><span class="qa-number">10</span><span>Почему нельзя молчать при приёме?</span></summary><p>Без голосовой команды два игрока могут броситься к одному мячу или столкнуться.</p></details>
+
+  <div class="guide-panels" id="guidePanels">
+    <div class="guide-grid">
+      <div class="guide-card card">
+        <div class="guide-section-head">
+          <div><div class="section-kicker">10 советов</div><h2 class="guide-title">Волейбол</h2></div>
+          <span class="guide-badge">10</span>
         </div>
-      </section>
+        <ol class="tips-list">
+          <li class="step"><div><strong>Разомнитесь до первой подачи</strong><span>Уделите 7–10 минут плечам, кистям, коленям и голеностопу, затем выполните несколько лёгких перебросов.</span></div></li><li class="step"><div><strong>Держите готовую стойку</strong><span>Колени согнуты, стопы на ширине плеч, корпус слегка наклонён вперёд, руки свободны перед собой.</span></div></li><li class="step"><div><strong>Принимайте мяч предплечьями</strong><span>Соедините руки, выпрямите локти и сформируйте ровную платформу — не бейте по мячу кистями.</span></div></li><li class="step"><div><strong>Сначала двигайте ноги</strong><span>Занимайте позицию за мячом до касания, чтобы не тянуться к нему руками в последний момент.</span></div></li><li class="step"><div><strong>Громко называйте свой мяч</strong><span>Короткое «Я!» или «Мой!» помогает избежать столкновений и показывает партнёрам, что приём на вас.</span></div></li><li class="step"><div><strong>Направляйте первый пас к связующему</strong><span>Не пытайтесь сразу отправить мяч сопернику: спокойный пас вперёд и вверх даёт команде время.</span></div></li><li class="step"><div><strong>Начните с надёжной подачи</strong><span>Используйте нижнюю подачу и цельтесь в свободную зону. Десять точных подач полезнее одной сильной.</span></div></li><li class="step"><div><strong>Не переходите под сеткой</strong><span>После блока или атаки приземляйтесь на своей стороне и следите за ногами соперников.</span></div></li><li class="step"><div><strong>Страхуйте партнёров</strong><span>Когда кто-то принимает или атакует, займите свободную зону рядом и будьте готовы к отскоку.</span></div></li><li class="step"><div><strong>Заканчивайте игру спокойно</strong><span>Сделайте лёгкую растяжку, выпейте воды и поблагодарите команду — хорошая атмосфера важнее результата.</span></div></li>
+        </ol>
+      </div>
+      <aside class="qa-card card">
+        <div class="qa-head">
+          <div><div class="section-kicker">10 вопросов</div><h2 class="guide-title">Волейбол</h2></div>
+          <span class="guide-badge">10</span>
+        </div>
+        <div class="qa-list">
+          <details class="question-card"><summary><span class="qa-number">01</span><span>Какова высота мужской сетки?</span></summary><p>2,43 м. Для женских соревнований стандартная высота — 2,24 м.</p></details><details class="question-card"><summary><span class="qa-number">02</span><span>Сколько касаний есть у команды?</span></summary><p>До трёх касаний для возврата мяча, не считая блока.</p></details><details class="question-card"><summary><span class="qa-number">03</span><span>Чем правильно принимать мяч снизу?</span></summary><p>Предплечьями, собранными в ровную платформу, с движением от ног и корпуса.</p></details><details class="question-card"><summary><span class="qa-number">04</span><span>Что делает либеро?</span></summary><p>Специализируется на приёме и защите в задней линии, не блокирует и не завершает атаку выше верхнего края сетки.</p></details><details class="question-card"><summary><span class="qa-number">05</span><span>Когда команды переходят по ротации?</span></summary><p>После того как команда отбирает право подачи у соперника, игроки перемещаются на одну позицию по часовой стрелке.</p></details><details class="question-card"><summary><span class="qa-number">06</span><span>Можно ли касаться сетки?</span></summary><p>Касание сетки во время игрового действия или вмешательство в розыгрыш считается ошибкой.</p></details><details class="question-card"><summary><span class="qa-number">07</span><span>Сколько очков нужно для победы в партии?</span></summary><p>Обычно 25 очков с преимуществом минимум в два очка; решающая партия часто играется до 15.</p></details><details class="question-card"><summary><span class="qa-number">08</span><span>Что означает формат 4×4?</span></summary><p>На площадке одновременно играют четыре человека с каждой стороны.</p></details><details class="question-card"><summary><span class="qa-number">09</span><span>Куда лучше направить первый пас?</span></summary><p>К связующему вперёд и вверх, чтобы команда могла организовать вторую передачу и атаку.</p></details><details class="question-card"><summary><span class="qa-number">10</span><span>Почему нельзя молчать при приёме?</span></summary><p>Без голосовой команды два игрока могут броситься к одному мячу или столкнуться.</p></details>
+        </div>
+      </aside>
     </div>
 
-    <div class="guide-panel theme-football" data-guide="football">
-      <div class="guide-grid">
-        <section class="guide-card card">
-          <div class="guide-section-head"><div><p class="section-kicker">ПЕРВЫЙ ВЫХОД НА ПОЛЕ</p><h2 class="guide-title">10 советов по мини-футболу</h2></div><span class="guide-badge">5×5 · НОВИЧОК</span></div>
-          <p class="guide-intro">В формате 5×5 важны первый контакт с мячом, быстрые решения и возврат в защиту.</p>
-          <ol class="tips-list">
-            <li class="step"><div><strong>Выберите подходящую обувь</strong><span>Для искусственного покрытия используйте сороконожки TF, для зала — футзалки IC, а не шиповки.</span></div></li>
-            <li class="step"><div><strong>Разомните голеностоп и паховую зону</strong><span>Добавьте лёгкие ускорения и смены направления перед игрой, чтобы подготовить тело к рывкам.</span></div></li>
-            <li class="step"><div><strong>Отработайте первое касание</strong><span>Принимайте мяч в сторону свободного пространства, а не строго под себя.</span></div></li>
-            <li class="step"><div><strong>Пасуйте внутренней стороной стопы</strong><span>Это самый контролируемый базовый пас: корпус над мячом, опорная нога направлена к цели.</span></div></li>
-            <li class="step"><div><strong>Смотрите вверх до получения мяча</strong><span>Заранее оцените партнёров и соперников, чтобы не терять время после первого касания.</span></div></li>
-            <li class="step"><div><strong>Открывайтесь под углом</strong><span>Не стойте за спиной защитника: сместитесь так, чтобы игрок с мячом видел вас и линию паса.</span></div></li>
-            <li class="step"><div><strong>Играйте просто в 1–2 касания</strong><span>Если нет свободного пространства, верните мяч партнёру и сразу предложите новую позицию.</span></div></li>
-            <li class="step"><div><strong>Возвращайтесь в защиту сразу</strong><span>После потери сокращайте путь к своим воротам и закрывайте ближайшую опасную зону.</span></div></li>
-            <li class="step"><div><strong>Избегайте жёстких подкатов</strong><span>Отбирайте мяч стоя, корпусом и позицией. Безопасность важнее эффектного вмешательства.</span></div></li>
-            <li class="step"><div><strong>Следите за темпом и водой</strong><span>Просите замену до полного истощения и пейте на паузах небольшими глотками.</span></div></li>
-          </ol>
-        </section>
-        <aside class="guide-card card">
-          <h2 class="guide-title">Чек-лист перед выходом</h2>
-          <div class="gear"><label><input type="checkbox" checked>Сороконожки TF или футзалки IC</label><label><input type="checkbox">Щитки и длинные гетры</label><label><input type="checkbox">Сменная майка контрастного цвета</label><label><input type="checkbox">Вода и полотенце</label><label><input type="checkbox">Ключи и телефон в надёжной сумке</label></div>
-          <div class="guide-foot"><span class="bio">Готовы попробовать?</span><a class="btn btn-primary" href="index.html">Найти партнёра</a></div>
-        </aside>
+    
+    <section class="card video-section">
+      <div class="qa-head">
+        <div><div class="section-kicker">YouTube</div><h2 class="guide-title">Видео-уроки</h2></div>
+        <span class="guide-badge">3</span>
       </div>
-      <section class="qa-card card">
-        <div class="qa-head"><div><p class="section-kicker">САМОПРОВЕРКА</p><h2 class="guide-title">10 вопросов о мини-футболе</h2></div><span class="guide-badge">НАЖМИТЕ, ЧТОБЫ УЗНАТЬ ОТВЕТ</span></div>
-        <div class="qa-list">
-          <details class="question-card"><summary><span class="qa-number">01</span><span>Сколько игроков команды на поле?</span></summary><p>Пять, включая вратаря. Остальные участники могут выходить на замену.</p></details>
-          <details class="question-card"><summary><span class="qa-number">02</span><span>Какая обувь нужна для искусственного газона?</span></summary><p>Сороконожки с маркировкой TF: множество небольших шипов равномерно распределяют нагрузку.</p></details>
-          <details class="question-card"><summary><span class="qa-number">03</span><span>Что такое первое касание?</span></summary><p>Действие, которым игрок останавливает или направляет прилетевший мяч до следующего паса, удара или движения.</p></details>
-          <details class="question-card"><summary><span class="qa-number">04</span><span>Чем удобен пас внутренней стороной стопы?</span></summary><p>Большая площадь контакта помогает точнее контролировать направление и силу паса.</p></details>
-          <details class="question-card"><summary><span class="qa-number">05</span><span>Зачем открываться под углом?</span></summary><p>Так между партнёрами остаётся свободная линия передачи, а игрок с мячом видит оба варианта продолжения.</p></details>
-          <details class="question-card"><summary><span class="qa-number">06</span><span>Что делать сразу после потери мяча?</span></summary><p>Вернуться в защитную позицию, закрыть опасную зону и помочь партнёрам, а не спорить с соперником.</p></details>
-          <details class="question-card"><summary><span class="qa-number">07</span><span>Зачем защитнику держать дистанцию?</span></summary><p>Правильная дистанция позволяет реагировать на движение и не даёт нападающему легко пройти мимо.</p></details>
-          <details class="question-card"><summary><span class="qa-number">08</span><span>Можно ли делать подкаты?</span></summary><p>В любительских играх жёсткие подкаты обычно запрещены договорённостью; заранее уточните правила площадки.</p></details>
-          <details class="question-card"><summary><span class="qa-number">09</span><span>Когда нужна замена?</span></summary><p>Когда темп падает, дыхание сбивается или вы перестаёте успевать возвращаться в защиту.</p></details>
-          <details class="question-card"><summary><span class="qa-number">10</span><span>Почему голосовые подсказки важны?</span></summary><p>Слова «Один!», «Сзади!» и «Домой!» помогают партнёрам быстрее принимать решения и избегать столкновений.</p></details>
-        </div>
-      </section>
-    </div>
+      <p class="guide-intro">Три проверенных урока для новичков с YouTube.</p>
+      <div class="video-grid">
+        
+        <a class="video-card" href="https://www.youtube.com/watch?v=8_YMO_ZSfsU" target="_blank" rel="noopener">
+          <span class="video-thumb"><img src="https://img.youtube.com/vi/8_YMO_ZSfsU/hqdefault.jpg" alt="" loading="lazy"><span class="video-play">▶</span></span>
+          <span class="video-meta"><strong>How to Overhand Serve a Volleyball for Beginners (Includes SERVING FORM)</strong><span>Sarah Pavan Volleyball</span></span>
+        </a>
+        
+        <a class="video-card" href="https://www.youtube.com/watch?v=gOgfoEGUDCA" target="_blank" rel="noopener">
+          <span class="video-thumb"><img src="https://img.youtube.com/vi/gOgfoEGUDCA/hqdefault.jpg" alt="" loading="lazy"><span class="video-play">▶</span></span>
+          <span class="video-meta"><strong>Passing FUNDAMENTALS - How to PASS Volleyball Tutorial (part 1/6)</strong><span>Elevate Yourself</span></span>
+        </a>
+        
+        <a class="video-card" href="https://www.youtube.com/watch?v=dJbv0h6EH0o" target="_blank" rel="noopener">
+          <span class="video-thumb"><img src="https://img.youtube.com/vi/dJbv0h6EH0o/hqdefault.jpg" alt="" loading="lazy"><span class="video-play">▶</span></span>
+          <span class="video-meta"><strong>How to PASS a Serve - Comprehensive Serve Receive Tutorial</strong><span>Coach Chijo</span></span>
+        </a>
+        
+      </div>
+    </section>
+    
 
-    <div class="guide-panel theme-basketball" data-guide="basketball">
-      <div class="guide-grid">
-        <section class="guide-card card">
-          <div class="guide-section-head"><div><p class="section-kicker">ПЕРВЫЙ ВЫХОД НА КОРТ</p><h2 class="guide-title">10 советов по стритболу</h2></div><span class="guide-badge">3×3 · НОВИЧОК</span></div>
-          <p class="guide-intro">В 3×3 мало свободного места, поэтому простые передачи, заслоны и контроль тела особенно важны.</p>
-          <ol class="tips-list">
-            <li class="step"><div><strong>Начните с разминки и лёгких бросков</strong><span>Разогрейте стопы, колени и плечи, затем выполните серию коротких бросков без максимальной силы.</span></div></li>
-            <li class="step"><div><strong>Держите низкую готовую стойку</strong><span>Согнутые колени и широкая постановка стоп помогают быстрее двигаться в атаке и защите.</span></div></li>
-            <li class="step"><div><strong>Ведите мяч подушечками пальцев</strong><span>Не бейте ладонью сверху: мягко контролируйте мяч пальцами и держите его примерно на уровне пояса.</span></div></li>
-            <li class="step"><div><strong>Поднимайте взгляд при ведении</strong><span>Смотрите на кольцо, партнёров и защитника, используя периферийное зрение для контроля мяча.</span></div></li>
-            <li class="step"><div><strong>Освойте разворот на опорной ноге</strong><span>После остановки сохраняйте опорную ногу на месте, а второй отталкивайтесь для защиты мяча.</span></div></li>
-            <li class="step"><div><strong>Отдавайте простой сильный пас</strong><span>Пас от груди или одним отскоком надёжнее сложной передачи через руки защитника.</span></div></li>
-            <li class="step"><div><strong>Ставьте заслон неподвижно</strong><span>Займите позицию, расставьте ноги и не двигайтесь в соперника после контакта.</span></div></li>
-            <li class="step"><div><strong>Защищайтесь ногами, а не руками</strong><span>Смещайтесь короткими шагами, держите руки активными и не хватайте соперника.</span></div></li>
-            <li class="step"><div><strong>Выводите мяч за дугу</strong><span>После подбора в защите или перехвата в 3×3 сначала выйдите за дугу, затем начинайте атаку.</span></div></li>
-            <li class="step"><div><strong>Честно называйте фолы</strong><span>В играх без судьи спорные эпизоды решайте спокойно и по заранее согласованным правилам.</span></div></li>
-          </ol>
-        </section>
-        <aside class="guide-card card">
-          <h2 class="guide-title">Чек-лист перед выходом</h2>
-          <div class="gear"><label><input type="checkbox" checked>Кроссовки с фиксацией голеностопа</label><label><input type="checkbox">Спортивная форма без карманов</label><label><input type="checkbox">Напульсник или полотенце</label><label><input type="checkbox">Вода</label><label><input type="checkbox">Свой мяч, если он есть</label></div>
-          <div class="guide-foot"><span class="bio">Готовы попробовать?</span><a class="btn btn-primary" href="index.html">Найти партнёра</a></div>
-        </aside>
-      </div>
-      <section class="qa-card card">
-        <div class="qa-head"><div><p class="section-kicker">САМОПРОВЕРКА</p><h2 class="guide-title">10 вопросов о стритболе</h2></div><span class="guide-badge">НАЖМИТЕ, ЧТОБЫ УЗНАТЬ ОТВЕТ</span></div>
-        <div class="qa-list">
-          <details class="question-card"><summary><span class="qa-number">01</span><span>Сколько игроков одной команды на площадке?</span></summary><p>Три. В официальном составе команды 3×3 может быть ещё один запасной игрок.</p></details>
-          <details class="question-card"><summary><span class="qa-number">02</span><span>Сколько колец используется в 3×3?</span></summary><p>Одно кольцо и одна половина стандартной баскетбольной площадки.</p></details>
-          <details class="question-card"><summary><span class="qa-number">03</span><span>До скольки очков обычно играют?</span></summary><p>Официальный матч может завершиться при наборе 21 очка, если игровое время ещё не истекло.</p></details>
-          <details class="question-card"><summary><span class="qa-number">04</span><span>Как оцениваются броски?</span></summary><p>Бросок изнутри дуги приносит 1 очко, из-за дуги — 2 очка.</p></details>
-          <details class="question-card"><summary><span class="qa-number">05</span><span>Что делать после подбора в защите?</span></summary><p>Перевести мяч за дугу пасом или ведением и только затем атаковать кольцо.</p></details>
-          <details class="question-card"><summary><span class="qa-number">06</span><span>Что такое опорная нога?</span></summary><p>Нога, которую игрок с мячом не может оторвать и снова поставить для перемещения без ведения.</p></details>
-          <details class="question-card"><summary><span class="qa-number">07</span><span>Что считается пробежкой?</span></summary><p>Недопустимое перемещение с мячом без ведения, включая нарушение правил опорной ноги.</p></details>
-          <details class="question-card"><summary><span class="qa-number">08</span><span>Как правильно ставить заслон?</span></summary><p>Неподвижно и заранее заняв позицию, не выставляя руки, локти и не двигаясь в соперника.</p></details>
-          <details class="question-card"><summary><span class="qa-number">09</span><span>Кто называет фол без судьи?</span></summary><p>Обычно игрок, на котором нарушили правила; при споре команды спокойно уточняют эпизод.</p></details>
-          <details class="question-card"><summary><span class="qa-number">10</span><span>Почему защита начинается с работы ног?</span></summary><p>Правильное перемещение позволяет оставаться перед соперником без лишних касаний и фолов.</p></details>
-        </div>
-      </section>
-    </div>
+    
+    
+    
 
-    <div class="guide-panel theme-tennis" data-guide="tennis">
-      <div class="guide-grid">
-        <section class="guide-card card">
-          <div class="guide-section-head"><div><p class="section-kicker">ПЕРВЫЙ ВЫХОД НА КОРТ</p><h2 class="guide-title">10 советов по теннису</h2></div><span class="guide-badge">1×1 · НОВИЧОК</span></div>
-          <p class="guide-intro">Для первых матчей важнее стабильно перебивать мяч через сетку, чем пытаться выиграть каждый розыгрыш одним ударом.</p>
-          <ol class="tips-list">
-            <li class="step"><div><strong>Начните с мини-тенниса</strong><span>Проведите 5–10 минут у сетки, мягко перебивая мяч с отскока и настраивая дистанцию.</span></div></li>
-            <li class="step"><div><strong>Используйте готовую стойку</strong><span>Ноги на ширине плеч, колени согнуты, ракетка перед корпусом обеими руками между ударами.</span></div></li>
-            <li class="step"><div><strong>Держите ракетку без лишнего напряжения</strong><span>Крепкий, но не зажатый хват помогает лучше чувствовать мяч и снижает нагрузку на предплечье.</span></div></li>
-            <li class="step"><div><strong>Следите за мячом до струн</strong><span>Не поднимайте голову к цели слишком рано — сначала завершите качественный контакт.</span></div></li>
-            <li class="step"><div><strong>Двигайтесь маленькими шагами</strong><span>Используйте подводящие шаги перед ударом, а не останавливайтесь в широкой неудобной позиции.</span></div></li>
-            <li class="step"><div><strong>Возвращайтесь в базовую позицию</strong><span>После удара восстанавливайте стойку возле центра задней линии с учётом направления мяча.</span></div></li>
-            <li class="step"><div><strong>Цельтесь в глубину и над сеткой</strong><span>Оставляйте запас над сеткой и не пытайтесь попасть точно по линии на первых тренировках.</span></div></li>
-            <li class="step"><div><strong>Настройте спокойный замах подачи</strong><span>Стабильный подброс перед собой и простая траектория важнее силы и скорости.</span></div></li>
-            <li class="step"><div><strong>Выучите счёт заранее</strong><span>Запомните последовательность 15, 30, 40, гейм и объявляйте счёт до подачи.</span></div></li>
-            <li class="step"><div><strong>Соблюдайте этикет корта</strong><span>Не заходите на соседний корт во время розыгрыша, возвращайте чужие мячи после паузы и используйте солнцезащитный крем.</span></div></li>
-          </ol>
-        </section>
-        <aside class="guide-card card">
-          <h2 class="guide-title">Чек-лист перед выходом</h2>
-          <div class="gear"><label><input type="checkbox" checked>Теннисные кроссовки для харда</label><label><input type="checkbox">Ракетка или аренда на корте</label><label><input type="checkbox">Банка свежих мячей</label><label><input type="checkbox">Кепка и вода</label><label><input type="checkbox">Солнцезащитный крем и полотенце</label></div>
-          <div class="guide-foot"><span class="bio">Готовы попробовать?</span><a class="btn btn-primary" href="index.html">Найти партнёра</a></div>
-        </aside>
-      </div>
-      <section class="qa-card card">
-        <div class="qa-head"><div><p class="section-kicker">САМОПРОВЕРКА</p><h2 class="guide-title">10 вопросов о теннисе</h2></div><span class="guide-badge">НАЖМИТЕ, ЧТОБЫ УЗНАТЬ ОТВЕТ</span></div>
-        <div class="qa-list">
-          <details class="question-card"><summary><span class="qa-number">01</span><span>Как считаются очки в гейме?</span></summary><p>Последовательность: 15, 30, 40 и выигранный гейм при нужном преимуществе.</p></details>
-          <details class="question-card"><summary><span class="qa-number">02</span><span>Что означает «ровно»?</span></summary><p>Счёт 40:40. После него игроку нужно получить преимущество, а затем выиграть ещё одно очко.</p></details>
-          <details class="question-card"><summary><span class="qa-number">03</span><span>Сколько геймов обычно нужно для сета?</span></summary><p>Шесть с преимуществом минимум в два гейма; при 6:6 часто проводится тай-брейк.</p></details>
-          <details class="question-card"><summary><span class="qa-number">04</span><span>Куда подавать мяч?</span></summary><p>По диагонали в соответствующий сервисный квадрат на стороне соперника.</p></details>
-          <details class="question-card"><summary><span class="qa-number">05</span><span>Сколько попыток есть на подачу?</span></summary><p>Две. Если обе подачи ошибочные, засчитывается двойная ошибка и очко получает соперник.</p></details>
-          <details class="question-card"><summary><span class="qa-number">06</span><span>Что происходит, если подача задела сетку?</span></summary><p>Если после этого мяч попал в правильный квадрат, объявляется «лет» и подача переигрывается без потери попытки.</p></details>
-          <details class="question-card"><summary><span class="qa-number">07</span><span>Считается ли мяч, попавший в линию?</span></summary><p>Да. Линия является частью игровой зоны, поэтому мяч на линии считается хорошим.</p></details>
-          <details class="question-card"><summary><span class="qa-number">08</span><span>Можно ли ударить после второго отскока?</span></summary><p>Нет. Мяч нужно отправить на сторону соперника до второго отскока на вашей стороне.</p></details>
-          <details class="question-card"><summary><span class="qa-number">09</span><span>Когда игроки меняются сторонами?</span></summary><p>После нечётного числа геймов в сете, а также по правилам тай-брейка.</p></details>
-          <details class="question-card"><summary><span class="qa-number">10</span><span>Зачем возвращаться к центру после удара?</span></summary><p>Базовая позиция сокращает путь к наиболее вероятным ответам соперника и помогает вовремя подготовиться.</p></details>
-        </div>
-      </section>
-    </div>
+    
+    <section class="card gear-card">
+      <div class="qa-head"><div><div class="section-kicker">✓</div><h2 class="guide-title">Снаряжение</h2></div></div>
+      <div class="gear"><label>Мяч Mikasa или аналог</label><label>Кроссовки для зала</label><label>Наколенники</label><label>Полотенце и вода</label></div>
+    </section>
+    
   </div>
 </section>
+
 </main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand"><span class="brand-mark">N</span><span class="brand-name">NextMove</span><span class="brand-badge">PRO</span></div>
+    <p class="footer-note">Статический сайт на HTML и CSS — без Python и JavaScript.</p>
+    <div class="footer-links">
+      <a href="beginners.html">Новичкам</a>
+      <a href="facts.html">Факты</a>
+      <a href="about.html">О создателе</a>
+    </div>
+    <div class="footer-copy">© 2027 NextMove · Loik Nuramhadzoda</div>
+  </div>
+</footer>
+
+
+
+<label class="backdrop" for="navToggle" aria-hidden="true"></label>
+<aside class="mobile-menu" id="mobileMenu" aria-label="Меню">
+  <div class="mm-head">
+    <a class="brand" href="index.html"><span class="brand-mark">N</span><span class="brand-name">NextMove</span><span class="brand-badge">PRO</span></a>
+    <label class="icon-btn" for="navToggle" aria-label="Закрыть">✕</label>
+  </div>
+  <nav class="mm-nav" aria-label="Мобильная навигация">
+    
+    <a class="mm-link" href="index.html">Игроки</a>
+    
+    <a class="mm-link" href="venues.html">Площадки</a>
+    
+    <a class="mm-link" href="tournaments.html">Турниры</a>
+    
+    
+    
+    <a class="mm-link active" href="beginners.html">Новичкам</a>
+    
+    <a class="mm-link" href="facts.html">Факты о спорте</a>
+    
+    
+    
+    <a class="mm-link" href="profile.html">Профиль</a>
+    
+    <a class="mm-link" href="about.html">О создателе</a>
+    
+  </nav>
+  <div class="mm-controls">
+    
+    
+    <div class="mm-row">
+      <span class="control-label">Цветовые темы</span>
+      <div class="mm-themes">
+        
+        <a class="theme-opt" href="#theme-lime-dark" title="lime-dark" aria-label="lime-dark" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-violet-dark" title="violet-dark" aria-label="violet-dark" style="background:linear-gradient(135deg,#0e0b14 50%,#a78bfa 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-ocean-dark" title="ocean-dark" aria-label="ocean-dark" style="background:linear-gradient(135deg,#08131a 50%,#4dd0e1 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-mint-light" title="mint-light" aria-label="mint-light" style="background:linear-gradient(135deg,#f2f4ee 50%,#173f2b 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-sunset-light" title="sunset-light" aria-label="sunset-light" style="background:linear-gradient(135deg,#faf3ec 50%,#c2410c 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-rose-light" title="rose-light" aria-label="rose-light" style="background:linear-gradient(135deg,#fbf2f4 50%,#be185d 50%)"></a>
+        
+      </div>
+    </div>
+    <div class="mm-row">
+      <span class="control-label">Language / Язык</span>
+      <div class="lang-control">
+        <a class="lang-btn active" href="beginners.html">RU</a>
+        <a class="lang-btn" href="en/beginners.html">EN</a>
+      </div>
+    </div>
+  </div>
+</aside>
 </body>
 </html>

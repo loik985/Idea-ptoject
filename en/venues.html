@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="lime-dark" data-season="offseason" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NextMove — Venues nearby</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Public+Sans:wght@400;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body data-page="venues"><span class="theme-anchor" id="theme-lime-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-violet-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-ocean-dark" aria-hidden="true"></span><span class="theme-anchor" id="theme-mint-light" aria-hidden="true"></span><span class="theme-anchor" id="theme-sunset-light" aria-hidden="true"></span><span class="theme-anchor" id="theme-rose-light" aria-hidden="true"></span>
+<input type="checkbox" id="navToggle" class="page-input" aria-hidden="true" tabindex="-1">
+
+<header class="site-header">
+  <div class="container header-top">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">N</span>
+      <span class="brand-name">NextMove</span>
+      <span class="brand-badge">PRO</span>
+    </a>
+    
+    <div class="header-actions">
+      
+      <div class="lang-control">
+        <a class="lang-btn" href="../venues.html">RU</a>
+        <a class="lang-btn active" href="venues.html">EN</a>
+      </div>
+      <details class="palette-control">
+        <summary class="palette-btn" title="Color themes" aria-label="Color themes">
+          <span class="palette-dot" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)" aria-hidden="true"></span>
+        </summary>
+        <div class="palette-pop">
+          
+          <a class="theme-opt" href="#theme-lime-dark" title="lime-dark" aria-label="lime-dark" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-violet-dark" title="violet-dark" aria-label="violet-dark" style="background:linear-gradient(135deg,#0e0b14 50%,#a78bfa 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-ocean-dark" title="ocean-dark" aria-label="ocean-dark" style="background:linear-gradient(135deg,#08131a 50%,#4dd0e1 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-mint-light" title="mint-light" aria-label="mint-light" style="background:linear-gradient(135deg,#f2f4ee 50%,#173f2b 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-sunset-light" title="sunset-light" aria-label="sunset-light" style="background:linear-gradient(135deg,#faf3ec 50%,#c2410c 50%)"></a>
+          
+          <a class="theme-opt" href="#theme-rose-light" title="rose-light" aria-label="rose-light" style="background:linear-gradient(135deg,#fbf2f4 50%,#be185d 50%)"></a>
+          
+        </div>
+      </details>
+      
+      <label class="burger" for="navToggle" aria-label="Menu"><span></span><span></span><span></span></label>
+    </div>
+  </div>
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="container nav-inner">
+      
+      <a class="nav-link" href="index.html">Players</a>
+      
+      <a class="nav-link active" href="venues.html">Venues</a>
+      
+      <a class="nav-link" href="tournaments.html">Tournaments</a>
+      
+      
+      
+      <a class="nav-link" href="beginners.html">Beginners</a>
+      
+      <a class="nav-link" href="facts.html">Sport facts</a>
+      
+      
+      
+      <a class="nav-link" href="profile.html">Profile</a>
+      
+      <a class="nav-link" href="about.html">About</a>
+      
+    </div>
+  </nav>
+</header>
+
+
+
+
+
+<main class="container">
+
+<section class="venues-page">
+  <div class="page-head reveal">
+    <div>
+      <h1 class="page-title">Venues nearby</h1>
+      <p class="page-sub">Halls, courts and slopes in your district — locations, prices and facilities.</p>
+    </div>
+    <span class="page-note">40 VENUES AVAILABLE</span>
+  </div>
+
+  
+
+  
+  <div class="grid grid-venues venues-grid" id="venuesGrid">
+    <article class="venue-card theme-volleyball reveal" id="vb-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Volleyball</span><span class="window-chip">0.4 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Karasuno Gym #2</h2>
+    <p class="bio">The legendary gym where the crows hit their stride. Parquet floor, a 2.43 m net and the famous Mikasa balls — big plays start here.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Central Park</span>
+    </div>
+    <ul class="venue-features"><li>2.43 m net</li><li>Mikasa balls</li><li>Parquet floor and stands</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 600 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-volleyball reveal" id="vb-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Volleyball</span><span class="window-chip">1.2 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Nekoma Gym</h2>
+    <p class="bio">A classic gym with the cat team&#39;s spirit: defence and receive come first. Evening sets for teams that know how to endure and wait for their chance.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">South Court</span>
+    </div>
+    <ul class="venue-features"><li>Polyurethane flooring</li><li>Receive training machine</li><li>Showers and lockers</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 500 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-volleyball reveal" id="vb-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Volleyball</span><span class="window-chip">2.1 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Fukurodani Gym</h2>
+    <p class="bio">Home of the owls: high ceilings, heavy serves and roars from the stands. Great lighting for evening games.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Arena City</span>
+    </div>
+    <ul class="venue-features"><li>12 m ceiling height</li><li>Professional net posts</li><li>Warm-up zone</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 700 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-volleyball reveal" id="vb-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Volleyball</span><span class="window-chip">3.4 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Shiratorizawa Palace</h2>
+    <p class="bio">A hall for those who bet on raw power: a spacious court, hard stands and an aura of absolute strength. Club training available.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Olimpiysky Boulevard</span>
+    </div>
+    <ul class="venue-features"><li>Two parallel courts</li><li>300-seat stands</li><li>Parking</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 800 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-volleyball reveal" id="vb-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Volleyball</span><span class="window-chip">4.5 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Rising Sun Beach</h2>
+    <p class="bio">A sandy court on the embankment — volleyball under the open sky, like a southern summer. Sun, a Mikasa ball and 2-on-2.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Summer season</span>
+      <span class="tag">Embankment</span>
+    </div>
+    <ul class="venue-features"><li>Sea sand</li><li>Beach volleyball balls</li><li>Courtside showers</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 300 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-football reveal" id="fb-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Football</span><span class="window-chip">0.8 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Blue Lock Arena 5×5</h2>
+    <p class="bio">The cage where strikers are born: a 5×5 pitch with boards, nets and mini goals. Go one-on-one with your ego.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Summer season</span>
+      <span class="tag">Arena City</span>
+    </div>
+    <ul class="venue-features"><li>Artificial turf</li><li>Floodlights until 11 pm</li><li>Enclosed by nets</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 400 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-football reveal" id="fb-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Football</span><span class="window-chip">2.6 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Egoist Arena</h2>
+    <p class="bio">An indoor hall with a perfect surface for futsal in any weather. 5×5 tournaments every weekend — prove your scoring formula.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">North Quarter</span>
+    </div>
+    <ul class="venue-features"><li>Futsal flooring</li><li>Changing rooms</li><li>Spectator stands</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 1200 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-football reveal" id="fb-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Football</span><span class="window-chip">3.0 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Isagi Mini Pitch</h2>
+    <p class="bio">An open mini pitch with soft turf at the edge of the park. Perfect for sharpening your dribbling and scoring your first career goals.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Summer season</span>
+      <span class="tag">Park District</span>
+    </div>
+    <ul class="venue-features"><li>Natural grass</li><li>5×2 m goals</li><li>Benches</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 350 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-football reveal" id="fb-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Football</span><span class="window-chip">1.7 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Nagi Court</h2>
+    <p class="bio">A compact boarded court for fast 3×3 and 4×4 games. If you value touch and control, this is your spot.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Summer season</span>
+      <span class="tag">West Park</span>
+    </div>
+    <ul class="venue-features"><li>Futsal-style boards</li><li>Evening floodlights</li><li>Free water</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 300 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-football reveal" id="fb-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Football</span><span class="window-chip">0.6 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Last Chance Pitch</h2>
+    <p class="bio">A classic street pitch where matches are decided in the final minutes. Rubber crumb replaced the asphalt — your knees will thank you.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Summer season</span>
+      <span class="tag">South Court</span>
+    </div>
+    <ul class="venue-features"><li>Rubber surface</li><li>Goals with nets</li><li>Lighting</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 250 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-basketball reveal" id="bb-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Basketball</span><span class="window-chip">0.5 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Seirin 3×3 Court</h2>
+    <p class="bio">The very street court where the Seirin team first warmed up. 3×3 streetball, asphalt and hoops with ringing nets.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Summer season</span>
+      <span class="tag">Central Park</span>
+    </div>
+    <ul class="venue-features"><li>Two 3×3 hoops</li><li>FIBA 3×3 markings</li><li>Floodlights</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 200 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-basketball reveal" id="bb-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Basketball</span><span class="window-chip">2.3 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Generation of Miracles Court</h2>
+    <p class="bio">An open court where believers in the Zone gather. Even asphalt, tree shade and passes that arrive before the thought.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Summer season</span>
+      <span class="tag">Park District</span>
+    </div>
+    <ul class="venue-features"><li>Sealed asphalt surface</li><li>Breakaway rims</li><li>Spectator zone</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 250 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-basketball reveal" id="bb-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Basketball</span><span class="window-chip">1.9 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Rakuzan Hall</h2>
+    <p class="bio">An indoor hall for five-on-five with professional markings and backboards. Teams with an emperor&#39;s cool head win here.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Arena City</span>
+    </div>
+    <ul class="venue-features"><li>NBA-standard parquet</li><li>Electronic scoreboard</li><li>200-seat stands</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 900 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-basketball reveal" id="bb-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Basketball</span><span class="window-chip">3.2 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Too Academy Gym</h2>
+    <p class="bio">The Too Academy gym: individual shooting drills, machines and a drive net. Train your shot from any distance.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">North Quarter</span>
+    </div>
+    <ul class="venue-features"><li>Shooting machine</li><li>Six hoops</li><li>Weight room</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 750 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-basketball reveal" id="bb-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Basketball</span><span class="window-chip">4.0 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Kaijo Street Court</h2>
+    <p class="bio">A waterfront streetball court with a view of the water. Floodlights come on at night — games run until the last bucket.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Summer season</span>
+      <span class="tag">Embankment</span>
+    </div>
+    <ul class="venue-features"><li>Waterfront view</li><li>Night floodlights</li><li>Drinking fountain</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 200 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-tennis reveal" id="tn-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Tennis</span><span class="window-chip">1.3 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Olimp Tennis Club</h2>
+    <p class="bio">The city&#39;s main club: six clay courts, racket rental and coaches who build your stroke from scratch. Evening tournaments in summer.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Summer season</span>
+      <span class="tag">Olimpiysky Boulevard</span>
+    </div>
+    <ul class="venue-features"><li>Clay courts</li><li>Racket rental</li><li>Coaching staff</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 800 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-tennis reveal" id="tn-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Tennis</span><span class="window-chip">2.8 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Forehand Hard Courts</h2>
+    <p class="bio">Four open hard courts with professional markings. Fast bounce — for lovers of aggressive tennis.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Summer season</span>
+      <span class="tag">South Court</span>
+    </div>
+    <ul class="venue-features"><li>Hard surface</li><li>Practice wall</li><li>Floodlights</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 600 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-tennis reveal" id="tn-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Tennis</span><span class="window-chip">3.6 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Ace Indoor Center</h2>
+    <p class="bio">An indoor complex with three courts and a perfect climate. Serve aces here while the snow falls outside.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">West Park</span>
+    </div>
+    <ul class="venue-features"><li>3 indoor courts</li><li>Heated hall</li><li>Cafe and locker rooms</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 1400 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-tennis reveal" id="tn-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Tennis</span><span class="window-chip">2.2 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Break Tennis Center</h2>
+    <p class="bio">A modern center with a slow surface for long rallies. Tactics coaches will break down your break points in detail.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Arena City</span>
+    </div>
+    <ul class="venue-features"><li>Slow surface</li><li>Video analysis</li><li>Tactics coaches</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 1200 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-tennis reveal" id="tn-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Tennis</span><span class="window-chip">5.2 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Lob Park Court</h2>
+    <p class="bio">A cosy park court with hedges instead of fences. Perfect for Saturday matches and first lessons with friends.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Summer season</span>
+      <span class="tag">Park District</span>
+    </div>
+    <ul class="venue-features"><li>Hedge surroundings</li><li>Ball rental</li><li>Practice wall</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 450 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skating reveal" id="sk-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Ice skating</span><span class="window-chip">1.5 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Kristall Ice Palace</h2>
+    <p class="bio">An Olympic-size indoor rink with skate rental and on-site sharpening. Free skating in the morning, music sessions in the evening.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Arena City</span>
+    </div>
+    <ul class="venue-features"><li>60×30 Olympic ice</li><li>Skate rental</li><li>On-site sharpening</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 400 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skating reveal" id="sk-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Ice skating</span><span class="window-chip">2.5 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Northern Lights Rink</h2>
+    <p class="bio">An indoor rink under a glass roof: daylight pours through like through ice, and coloured lights take over at night. A warm food court nearby.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">North Quarter</span>
+    </div>
+    <ul class="venue-features"><li>Glass roof</li><li>Colour lighting</li><li>Food court</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 350 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skating reveal" id="sk-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Ice skating</span><span class="window-chip">0.7 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Winter Tale Open Rink</h2>
+    <p class="bio">An open rink on the main square with fairy lights and hot cocoa stands. Open while the frost holds the ice.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Winter season</span>
+      <span class="tag">Central Park</span>
+    </div>
+    <ul class="venue-features"><li>Fairy lights</li><li>Hot drinks</li><li>Skate rental</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 250 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skating reveal" id="sk-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Ice skating</span><span class="window-chip">1.9 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Ice Wave Indoor Rink</h2>
+    <p class="bio">An indoor rink with neon night sessions and morning hockey markings. A figure skating school for kids and adults.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Arena City</span>
+    </div>
+    <ul class="venue-features"><li>Night sessions</li><li>Figure skating school</li><li>Rental and sharpening</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 380 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skating reveal" id="sk-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Ice skating</span><span class="window-chip">3.2 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Polyus Rink</h2>
+    <p class="bio">A family indoor rink with a café right at the boards. Kids&#39; sessions with entertainers and a slow zone for beginners on weekends.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Olimpiysky Boulevard</span>
+    </div>
+    <ul class="venue-features"><li>Family sessions</li><li>Rink-side café</li><li>Slow beginner zone</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 300 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-snowboarding reveal" id="sb-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Snowboarding</span><span class="window-chip">5.5 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Jump Line Snow Park</h2>
+    <p class="bio">A park with kickers, rails and jumps for progression. A gentle beginner zone and freestyle instructors are available.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Winter season</span>
+      <span class="tag">West Park</span>
+    </div>
+    <ul class="venue-features"><li>Kickers and rails</li><li>Gear rental</li><li>Instructors</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 2000 ₽/day</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-snowboarding reveal" id="sb-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Snowboarding</span><span class="window-chip">4.8 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">White Dragon Slope</h2>
+    <p class="bio">A groomed 900 m run with a drag lift. Two difficulty levels — from a gentle learning zone to a steep speed section.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Winter season</span>
+      <span class="tag">North Quarter</span>
+    </div>
+    <ul class="venue-features"><li>Drag lift</li><li>Daily grooming</li><li>Board and ski rental</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 2500 ₽/day</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-snowboarding reveal" id="sb-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Snowboarding</span><span class="window-chip">2.2 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Vershina Indoor Snow Center</h2>
+    <p class="bio">A 400 m indoor slope with a chair lift and a jump zone. Snow is maintained all year — you can ride even in summer.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Arena City</span>
+    </div>
+    <ul class="venue-features"><li>400 m indoor slope</li><li>Chair lift</li><li>Freestyle school</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 1800 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-snowboarding reveal" id="sb-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Snowboarding</span><span class="window-chip">4.1 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Ice Flow Snow Park</h2>
+    <p class="bio">An indoor park with a jib zone, rails and a tubing run. Full gear rental right in the building.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">North Quarter</span>
+    </div>
+    <ul class="venue-features"><li>Jib zone and rails</li><li>Tubing run</li><li>Full rental</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 1500 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-snowboarding reveal" id="sb-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Snowboarding</span><span class="window-chip">6.8 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Snegir Snow Complex</h2>
+    <p class="bio">A warm indoor complex with a 700 m run, evening lighting and snowboard instructors for your first descent.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">West Park</span>
+    </div>
+    <ul class="venue-features"><li>700 m run</li><li>Evening lighting</li><li>Snowboard instructors</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 2200 ₽/day</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-hockey reveal" id="hk-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Hockey</span><span class="window-chip">1.1 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Typhoon Ice Arena</h2>
+    <p class="bio">An indoor arena with professional hockey ice: boards, markings and stands for a thousand fans. Ice rental for teams and amateurs.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Arena City</span>
+    </div>
+    <ul class="venue-features"><li>Professional boards</li><li>1000-seat stands</li><li>Team locker rooms</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 1500 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-hockey reveal" id="hk-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Hockey</span><span class="window-chip">2.9 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Buran Hockey Center</h2>
+    <p class="bio">The city&#39;s second arena with a European rink and an ice maintenance system. Morning skates and evening amateur leagues.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Olimpiysky Boulevard</span>
+    </div>
+    <ul class="venue-features"><li>European rink</li><li>Gear rental</li><li>Amateur league</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 1300 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-hockey reveal" id="hk-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Hockey</span><span class="window-chip">2.6 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Ice Legion Arena</h2>
+    <p class="bio">Two ice rinks under one roof: a training rink and a game rink. A goalie school and a gear shop in the lobby.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">North Quarter</span>
+    </div>
+    <ul class="venue-features"><li>Two ice rinks</li><li>Goalie school</li><li>Gear shop</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 1200 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-hockey reveal" id="hk-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Hockey</span><span class="window-chip">0.9 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Pobeda Ice Palace</h2>
+    <p class="bio">A palace with a full-size 60×26 rink, night training sessions and 500-seat stands.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Arena City</span>
+    </div>
+    <ul class="venue-features"><li>60×26 rink</li><li>Night sessions</li><li>500-seat stands</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 1600 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-hockey reveal" id="hk-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Hockey</span><span class="window-chip">3.5 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Hockey Master Center</h2>
+    <p class="bio">A personal training center: team skates, shooting drills and full gear rental.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Olimpiysky Boulevard</span>
+    </div>
+    <ul class="venue-features"><li>Personal training</li><li>Team skates</li><li>Full gear rental</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 1100 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skiing reveal" id="si-1">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Skiing</span><span class="window-chip">6.0 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">North Loop Ski Base</h2>
+    <p class="bio">A base with groomed 5 km and 10 km trails, ski rental and a warm changing room. Classic or skating — pick your style.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Winter season</span>
+      <span class="tag">West Park</span>
+    </div>
+    <ul class="venue-features"><li>5 and 10 km trails</li><li>Ski rental</li><li>Warm changing room</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 900 ₽/day</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skiing reveal" id="si-2">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Skiing</span><span class="window-chip">1.6 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Snowy Land Indoor Ski Center</h2>
+    <p class="bio">A 350 m indoor slope with a lift and a carving school. Riding that never depends on the weather or season.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Arena City</span>
+    </div>
+    <ul class="venue-features"><li>350 m indoor slope</li><li>Lift</li><li>Carving school</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 1900 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skiing reveal" id="si-3">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Skiing</span><span class="window-chip">3.8 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Polar Star Ski Base</h2>
+    <p class="bio">A warm base with a changing room, ski rental and groomed 3 and 7 km trails with evening lighting.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Winter season</span>
+      <span class="tag">North Quarter</span>
+    </div>
+    <ul class="venue-features"><li>3 and 7 km trails</li><li>Evening lighting</li><li>Warm changing room</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 950 ₽/day</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skiing reveal" id="si-4">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Skiing</span><span class="window-chip">7.2 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Frost Valley Trail</h2>
+    <p class="bio">A 15 km trail through a snowy valley with a rental point and the Fireplace café at the finish.</p>
+    <div class="tag-row">
+      <span class="tag vbadge outdoor">Outdoor</span>
+      <span class="tag vbadge season">Winter season</span>
+      <span class="tag">West Park</span>
+    </div>
+    <ul class="venue-features"><li>15 km trail</li><li>Rental point</li><li>Fireplace café</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 800 ₽/day</span></span>
+      
+    </div>
+  </div>
+</article><article class="venue-card theme-skiing reveal" id="si-5">
+  <div class="banner"><div class="banner-top">
+    <span class="sport-chip-sm">Skiing</span><span class="window-chip">2.4 km</span>
+  </div></div>
+  <div class="card-body">
+    <h2 class="player-name">Lednikovy Ski Center</h2>
+    <p class="bio">An indoor ski center with a gentle 300 m slope for beginners and ski and snowboard rental.</p>
+    <div class="tag-row">
+      <span class="tag vbadge indoor">Indoor</span>
+      <span class="tag vbadge season">All year</span>
+      <span class="tag">Arena City</span>
+    </div>
+    <ul class="venue-features"><li>300 m beginner slope</li><li>Ski and snowboard rental</li><li>Instructors</li></ul>
+    <div class="book-row">
+      <span class="venue-line"><span>from 2000 ₽/hour</span></span>
+      
+    </div>
+  </div>
+</article>
+  </div>
+  
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand"><span class="brand-mark">N</span><span class="brand-name">NextMove</span><span class="brand-badge">PRO</span></div>
+    <p class="footer-note">A static HTML and CSS site — no Python or JavaScript.</p>
+    <div class="footer-links">
+      <a href="beginners.html">Beginners</a>
+      <a href="facts.html">Facts</a>
+      <a href="about.html">About the creator</a>
+    </div>
+    <div class="footer-copy">© 2027 NextMove · Loik Nuramhadzoda</div>
+  </div>
+</footer>
+
+
+
+<label class="backdrop" for="navToggle" aria-hidden="true"></label>
+<aside class="mobile-menu" id="mobileMenu" aria-label="Menu">
+  <div class="mm-head">
+    <a class="brand" href="index.html"><span class="brand-mark">N</span><span class="brand-name">NextMove</span><span class="brand-badge">PRO</span></a>
+    <label class="icon-btn" for="navToggle" aria-label="Close">✕</label>
+  </div>
+  <nav class="mm-nav" aria-label="Mobile navigation">
+    
+    <a class="mm-link" href="index.html">Players</a>
+    
+    <a class="mm-link active" href="venues.html">Venues</a>
+    
+    <a class="mm-link" href="tournaments.html">Tournaments</a>
+    
+    
+    
+    <a class="mm-link" href="beginners.html">Beginners</a>
+    
+    <a class="mm-link" href="facts.html">Sport facts</a>
+    
+    
+    
+    <a class="mm-link" href="profile.html">Profile</a>
+    
+    <a class="mm-link" href="about.html">About</a>
+    
+  </nav>
+  <div class="mm-controls">
+    
+    
+    <div class="mm-row">
+      <span class="control-label">Color themes</span>
+      <div class="mm-themes">
+        
+        <a class="theme-opt" href="#theme-lime-dark" title="lime-dark" aria-label="lime-dark" style="background:linear-gradient(135deg,#0b0e0d 50%,#c8f169 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-violet-dark" title="violet-dark" aria-label="violet-dark" style="background:linear-gradient(135deg,#0e0b14 50%,#a78bfa 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-ocean-dark" title="ocean-dark" aria-label="ocean-dark" style="background:linear-gradient(135deg,#08131a 50%,#4dd0e1 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-mint-light" title="mint-light" aria-label="mint-light" style="background:linear-gradient(135deg,#f2f4ee 50%,#173f2b 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-sunset-light" title="sunset-light" aria-label="sunset-light" style="background:linear-gradient(135deg,#faf3ec 50%,#c2410c 50%)"></a>
+        
+        <a class="theme-opt" href="#theme-rose-light" title="rose-light" aria-label="rose-light" style="background:linear-gradient(135deg,#fbf2f4 50%,#be185d 50%)"></a>
+        
+      </div>
+    </div>
+    <div class="mm-row">
+      <span class="control-label">Language</span>
+      <div class="lang-control">
+        <a class="lang-btn" href="../venues.html">RU</a>
+        <a class="lang-btn active" href="venues.html">EN</a>
+      </div>
+    </div>
+  </div>
+</aside>
+</body>
+</html>
